@@ -2691,6 +2691,14 @@
   "lib-main-library-family-storytime-arctic-animals-sat-11-00": {
    "firstSeen": "2026-11-29 02:38:24",
    "full": false
+  },
+  "jr-506905-22123398": {
+   "firstSeen": "2026-11-30 08:54:54",
+   "full": false
+  },
+  "lib-main-library-family-storytime-arctic-animals-sun-13-30": {
+   "firstSeen": "2026-11-30 08:54:54",
+   "full": false
   }
  },
  "watch": {
@@ -2741,8 +2749,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "5029ef7faa27ea45",
-   "changedAt": "2026-11-29 19:24:43",
+   "hash": "1b4958141aa7c585",
+   "changedAt": "2026-11-30 08:54:54",
    "ok": true
   },
   "learn-sing-grow": {
