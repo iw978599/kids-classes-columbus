@@ -612,7 +612,7 @@
   },
   "cct-2491830": {
    "firstSeen": "2026-10-30 23:09:05",
-   "full": false
+   "full": true
   },
   "lib-south-high-family-storytime-fri-10-30": {
    "firstSeen": "2026-10-30 23:09:05",
@@ -2741,8 +2741,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "039a5f1ef1874004",
-   "changedAt": "2026-11-29 02:38:24",
+   "hash": "5029ef7faa27ea45",
+   "changedAt": "2026-11-29 19:24:43",
    "ok": true
   },
   "learn-sing-grow": {

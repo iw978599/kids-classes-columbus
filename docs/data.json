@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-29 12:56:54",
+ "checkedAt": "2026-11-29 19:24:43",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 299,
-   "lastSuccess": "2026-11-29 12:56:54"
+   "lastSuccess": "2026-11-29 19:24:43"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-11-29 12:56:54"
+   "lastSuccess": "2026-11-29 19:24:43"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 1,
-   "lastSuccess": "2026-11-29 12:56:54"
+   "lastSuccess": "2026-11-29 19:24:43"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-11-29 12:56:54"
+   "lastSuccess": "2026-11-29 19:24:43"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 92,
-   "lastSuccess": "2026-11-29 12:56:54"
+   "lastSuccess": "2026-11-29 19:24:43"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 20,
-   "lastSuccess": "2026-11-29 12:56:54"
+   "lastSuccess": "2026-11-29 19:24:43"
   }
  },
  "items": [
@@ -2225,7 +2225,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 15,
+   "openings": 10,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -4812,7 +4812,7 @@
    "lon": -83.097336833861,
    "price": "$50.00 resident, $60.00 non-resident",
    "status": "open",
-   "openings": 6,
+   "openings": 5,
    "opensAt": "2026-11-16 12:00:00",
    "closesAt": null,
    "notes": [],
@@ -4975,7 +4975,7 @@
    "lon": -83.097336833861,
    "price": "$50.00 resident, $60.00 non-resident",
    "status": "open",
-   "openings": 18,
+   "openings": 17,
    "opensAt": "2026-11-16 12:00:00",
    "closesAt": null,
    "notes": [],
@@ -10810,40 +10810,6 @@
    "firstSeen": "2026-11-10 18:28:12"
   },
   {
-   "id": "cct-2491830",
-   "source": "cct",
-   "provider": "Columbus Children's Theatre",
-   "name": "Story Explorers: Little Actors, Big Adventures on the High Seas!",
-   "category": "Theatre",
-   "ages": "Ages 3–6",
-   "ageMin": 36,
-   "ageMax": 84,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "09:15",
-   "endTime": "10:00",
-   "firstDate": "2027-01-23",
-   "lastDate": "2027-03-06",
-   "sessions": null,
-   "location": "CCT Naghten Studios",
-   "address": "177 E Naghten St, Columbus, OH 43215",
-   "lat": 39.968752266822,
-   "lon": -82.996387316646,
-   "price": "See listing",
-   "status": "open",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [
-    "CCT cancels classes that don't reach minimum enrollment."
-   ],
-   "url": "https://tickets.columbuschildrenstheatre.org/events/columbuschildrenstheatre/2491830",
-   "miles": 2,
-   "neighborhood": "Downtown & Near East",
-   "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
    "id": "rec-8258",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -13461,7 +13427,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-11-29 02:38:24",
+   "changedAt": "2026-11-29 19:24:43",
    "watchOk": true
   },
   {
