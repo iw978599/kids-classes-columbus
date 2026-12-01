@@ -2212,7 +2212,7 @@
   },
   "rec-9788": {
    "firstSeen": "2026-11-17 19:59:54",
-   "full": false,
+   "full": true,
    "spotOpenedAt": "2026-11-24 18:56:05"
   },
   "rec-9778": {
@@ -2699,6 +2699,78 @@
   "lib-main-library-family-storytime-arctic-animals-sun-13-30": {
    "firstSeen": "2026-11-30 08:54:54",
    "full": false
+  },
+  "rec-8676": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8666": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8419": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8418": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8377": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8675": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8674": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8677": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-10156": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": true
+  },
+  "rec-8793": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8400": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8399": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8398": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8401": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8664": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "rec-8671": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "jr-506905-22123477": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
+  },
+  "jr-506905-22123059": {
+   "firstSeen": "2026-12-01 00:52:01",
+   "full": false
   }
  },
  "watch": {
@@ -2718,18 +2790,18 @@
    "ok": true
   },
   "osu-cms": {
-   "hash": "01738847dff68fda",
-   "changedAt": "2026-11-10 18:28:12",
+   "hash": "1286dcc1ef3d84ff",
+   "changedAt": "2026-12-01 00:52:01",
    "ok": true
   },
   "soccer-shots": {
-   "hash": "bc22ff99fd155ca3",
-   "changedAt": null,
+   "hash": "ed2c24f85da7ef4a",
+   "changedAt": "2026-12-01 00:52:01",
    "ok": true
   },
   "zoo": {
-   "hash": "739612bf762449f1",
-   "changedAt": "2026-11-29 02:38:24",
+   "hash": "8ad815f86d519ccf",
+   "changedAt": "2026-12-01 00:52:01",
    "ok": true
   },
   "metro-parks": {
@@ -2749,8 +2821,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "1b4958141aa7c585",
-   "changedAt": "2026-11-30 08:54:54",
+   "hash": "1a0944e5b9da86b6",
+   "changedAt": "2026-12-01 00:52:01",
    "ok": true
   },
   "learn-sing-grow": {
