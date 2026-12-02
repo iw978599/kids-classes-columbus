@@ -2771,6 +2771,158 @@
   "jr-506905-22123059": {
    "firstSeen": "2026-12-01 00:52:01",
    "full": false
+  },
+  "rec-9725": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8733": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8785": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8471": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-10195": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": true
+  },
+  "rec-10197": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-10196": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": true
+  },
+  "rec-10199": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8481": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8489": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8281": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8282": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8728": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8730": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8482": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8479": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8731": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8472": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8473": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8480": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8468": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8469": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8470": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8467": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-10194": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": true
+  },
+  "rec-8736": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8641": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8485": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8486": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8487": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8639": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8737": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8483": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8484": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8634": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "rec-8280": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "jr-506905-22123402": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
+  },
+  "jr-506905-22123456": {
+   "firstSeen": "2026-12-01 21:53:41",
+   "full": false
   }
  },
  "watch": {
@@ -2811,8 +2963,8 @@
    "error": "HTTP 403 for https://ohfranklinctyweb.myvscloud.com/wbwsc/ohfranklinctywt.wsc/search.html?module=AR&type=preschool"
   },
   "fpc": {
-   "hash": "6d1444e73b1c396d",
-   "changedAt": "2026-11-29 02:38:24",
+   "hash": "6905da3e4abb3dce",
+   "changedAt": "2026-12-01 21:53:41",
    "ok": true
   },
   "ua-rec": {
@@ -2821,8 +2973,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "1a0944e5b9da86b6",
-   "changedAt": "2026-12-01 00:52:01",
+   "hash": "a230d42cfa326160",
+   "changedAt": "2026-12-01 21:53:41",
    "ok": true
   },
   "learn-sing-grow": {
@@ -2846,13 +2998,13 @@
    "ok": true
   },
   "camp-audubon": {
-   "hash": "e556c548dcda698a",
-   "changedAt": "2026-11-23 21:16:35",
+   "hash": "801b7de82235f534",
+   "changedAt": "2026-12-01 21:53:41",
    "ok": true
   },
   "camp-fpc": {
-   "hash": "4769515d2e5d29c8",
-   "changedAt": "2026-11-29 02:38:24",
+   "hash": "e03e5736f076f33b",
+   "changedAt": "2026-12-01 21:53:41",
    "ok": true
   },
   "camp-cct": {
