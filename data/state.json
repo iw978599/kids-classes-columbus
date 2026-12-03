@@ -948,7 +948,7 @@
   },
   "rec-7639": {
    "firstSeen": "2026-10-30 23:09:05",
-   "full": false
+   "full": true
   },
   "rec-7640": {
    "firstSeen": "2026-10-30 23:09:05",
@@ -2202,7 +2202,7 @@
   },
   "rec-9785": {
    "firstSeen": "2026-11-17 19:59:54",
-   "full": false,
+   "full": true,
    "spotOpenedAt": "2026-11-19 21:23:16"
   },
   "rec-9786": {
@@ -2963,18 +2963,18 @@
    "error": "HTTP 403 for https://ohfranklinctyweb.myvscloud.com/wbwsc/ohfranklinctywt.wsc/search.html?module=AR&type=preschool"
   },
   "fpc": {
-   "hash": "6905da3e4abb3dce",
-   "changedAt": "2026-12-01 21:53:41",
+   "hash": "2c6a52a732b0602f",
+   "changedAt": "2026-12-02 21:33:43",
    "ok": true
   },
   "ua-rec": {
-   "hash": "27ebb7c33ad5a7ed",
-   "changedAt": "2026-11-03 14:33:20",
+   "hash": "d6f5003f1141ebe3",
+   "changedAt": "2026-12-02 21:33:43",
    "ok": true
   },
   "dublin-dance": {
-   "hash": "a230d42cfa326160",
-   "changedAt": "2026-12-01 21:53:41",
+   "hash": "59621f7910365f02",
+   "changedAt": "2026-12-02 21:33:43",
    "ok": true
   },
   "learn-sing-grow": {
@@ -2988,8 +2988,8 @@
    "ok": true
   },
   "camp-columbus": {
-   "hash": "53514564fcc91223",
-   "changedAt": null,
+   "hash": "f2f04f3f93d4fc63",
+   "changedAt": "2026-12-02 21:33:43",
    "ok": true
   },
   "camp-relate-grow": {
@@ -3003,8 +3003,8 @@
    "ok": true
   },
   "camp-fpc": {
-   "hash": "e03e5736f076f33b",
-   "changedAt": "2026-12-01 21:53:41",
+   "hash": "dc47a45dd032d398",
+   "changedAt": "2026-12-02 21:33:43",
    "ok": true
   },
   "camp-cct": {
