@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-05 02:57:57",
+ "checkedAt": "2026-12-05 13:07:31",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -23,38 +23,38 @@
   "rec": {
    "label": "Columbus Rec & Parks",
    "ok": true,
-   "count": 347,
-   "lastSuccess": "2026-12-05 02:57:57"
+   "count": 348,
+   "lastSuccess": "2026-12-05 13:07:31"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-05 02:57:57"
+   "lastSuccess": "2026-12-05 13:07:31"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 1,
-   "lastSuccess": "2026-12-05 02:57:57"
+   "lastSuccess": "2026-12-05 13:07:31"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-05 02:57:57"
+   "lastSuccess": "2026-12-05 13:07:31"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 98,
-   "lastSuccess": "2026-12-05 02:57:57"
+   "lastSuccess": "2026-12-05 13:07:31"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 19,
-   "lastSuccess": "2026-12-05 02:57:57"
+   "lastSuccess": "2026-12-05 13:07:31"
   }
  },
  "items": [
@@ -475,38 +475,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "jr-506905-22125833",
-   "source": "jackrabbit",
-   "provider": "Wendy's Gymnastics",
-   "name": "BEG/INT 6-9 - Thurs @ 5:45pm",
-   "category": "Gymnastics",
-   "ages": "6 yrs - 9 yrs",
-   "ageMin": 72,
-   "ageMax": 120,
-   "days": [
-    "Thu"
-   ],
-   "startTime": "17:45",
-   "endTime": "18:40",
-   "firstDate": "2026-08-31",
-   "lastDate": "2027-05-28",
-   "sessions": null,
-   "location": "Wendy's Gymnastics",
-   "address": "2460 Wood Ave, Columbus, OH 43221",
-   "lat": 40.009629846106,
-   "lon": -83.034094847396,
-   "price": "$109.00 tuition",
-   "status": "anytime",
-   "openings": 1,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22125833&loc=",
-   "miles": 5.3,
-   "neighborhood": "Upper Arlington",
-   "firstSeen": "2026-11-11 01:38:22"
-  },
-  {
    "id": "jr-506905-22125744",
    "source": "jackrabbit",
    "provider": "Wendy's Gymnastics",
@@ -849,7 +817,7 @@
    "lon": -83.034094847396,
    "price": "$99.00 tuition",
    "status": "anytime",
-   "openings": 5,
+   "openings": 3,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -4778,7 +4746,7 @@
    "lon": -83.097336833861,
    "price": "$50.00 resident, $60.00 non-resident",
    "status": "open",
-   "openings": 3,
+   "openings": 1,
    "opensAt": "2026-11-16 12:00:00",
    "closesAt": null,
    "notes": [],
@@ -5005,7 +4973,7 @@
    "lon": -83.097336833861,
    "price": "$50.00 resident, $60.00 non-resident",
    "status": "open",
-   "openings": 17,
+   "openings": 15,
    "opensAt": "2026-11-16 12:00:00",
    "closesAt": null,
    "notes": [],
@@ -5109,6 +5077,38 @@
    "miles": null,
    "neighborhood": "Other locations",
    "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "jr-513881-22653743",
+   "source": "jackrabbit",
+   "provider": "K Studio Dance",
+   "name": "Creative Movement",
+   "category": "Dance",
+   "ages": "3 yrs - 3 yrs",
+   "ageMin": 36,
+   "ageMax": 48,
+   "days": [
+    "Sat"
+   ],
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "firstDate": "2027-01-09",
+   "lastDate": "2027-02-27",
+   "sessions": null,
+   "location": "K Studio Dance",
+   "address": "1152 Kenny Centre Mall, Columbus, OH 43220",
+   "lat": 40.051102947073,
+   "lon": -83.049880978134,
+   "price": "$120.00 tuition",
+   "status": "open",
+   "openings": 8,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=513881&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22653743&loc=",
+   "miles": 8.2,
+   "neighborhood": "Northwest & Dublin",
+   "firstSeen": "2026-12-05 13:07:31"
   },
   {
    "id": "rec-8528",
@@ -5301,6 +5301,38 @@
    "miles": 10.3,
    "neighborhood": "Northwest & Dublin",
    "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "rec-8416",
+   "source": "rec",
+   "provider": "Columbus Rec & Parks",
+   "name": "Beginning/Intermediate Tumbling",
+   "category": "Gymnastics",
+   "ages": "Age at least 6 yrs but less than 10 yrs",
+   "ageMin": 72,
+   "ageMax": 120,
+   "days": [
+    "Mon"
+   ],
+   "startTime": "18:30",
+   "endTime": "19:30",
+   "firstDate": "2027-01-11",
+   "lastDate": "2027-03-29",
+   "sessions": 10,
+   "location": "Whetstone Park",
+   "address": "3923 N HIGH ST, COLUMBUS, OH 43214",
+   "lat": 40.0419444,
+   "lon": -83.0194043,
+   "price": "$49.00 resident, $58.00 non-resident",
+   "status": "upcoming",
+   "openings": 12,
+   "opensAt": "2027-01-05 12:30:00",
+   "closesAt": null,
+   "notes": [],
+   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/8416?onlineSiteId=0&from_original_cui=true",
+   "miles": 7.2,
+   "neighborhood": "Clintonville",
+   "firstSeen": "2026-12-05 13:07:31"
   },
   {
    "id": "rec-9146",
@@ -10562,7 +10594,7 @@
     "Fri"
    ],
    "startTime": "13:15",
-   "endTime": "14:15",
+   "endTime": "14:00",
    "firstDate": "2027-01-15",
    "lastDate": "2027-03-05",
    "sessions": 8,
@@ -14922,7 +14954,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-05 02:57:57",
+   "changedAt": "2026-12-05 13:07:31",
    "watchOk": true
   },
   {
@@ -14962,7 +14994,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-05 02:57:57",
+   "changedAt": "2026-12-05 13:07:31",
    "watchOk": true
   },
   {
