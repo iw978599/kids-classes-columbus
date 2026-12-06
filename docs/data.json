@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-05 19:12:16",
+ "checkedAt": "2026-12-06 02:44:51",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -23,38 +23,38 @@
   "rec": {
    "label": "Columbus Rec & Parks",
    "ok": true,
-   "count": 348,
-   "lastSuccess": "2026-12-05 19:12:16"
+   "count": 346,
+   "lastSuccess": "2026-12-06 02:44:51"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-05 19:12:16"
+   "lastSuccess": "2026-12-06 02:44:51"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 1,
-   "lastSuccess": "2026-12-05 19:12:16"
+   "lastSuccess": "2026-12-06 02:44:51"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-05 19:12:16"
+   "lastSuccess": "2026-12-06 02:44:51"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 97,
-   "lastSuccess": "2026-12-05 19:12:16"
+   "lastSuccess": "2026-12-06 02:44:51"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
-   "count": 19,
-   "lastSuccess": "2026-12-05 19:12:16"
+   "count": 20,
+   "lastSuccess": "2026-12-06 02:44:51"
   }
  },
  "items": [
@@ -2235,70 +2235,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "lib-main-library-family-storytime-sat-11-00",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Family Storytime",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "11:00",
-   "endTime": "11:30",
-   "firstDate": "2026-12-05",
-   "lastDate": "2026-12-12",
-   "sessions": null,
-   "location": "Main Library branch",
-   "address": "96 S Grant Ave, Columbus, OH 43215",
-   "lat": 39.961199462733,
-   "lon": -82.990580352092,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/17632283",
-   "miles": 1.5,
-   "neighborhood": "Downtown & Near East",
-   "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
-   "id": "lib-south-high-kids-create-sat-14-00",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Kids Create",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "14:00",
-   "endTime": "15:00",
-   "firstDate": "2026-12-05",
-   "lastDate": "2026-12-12",
-   "sessions": null,
-   "location": "South High branch",
-   "address": "3540 S High St, Columbus, OH 43207",
-   "lat": 39.889174528675,
-   "lon": -82.997669422075,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/16398852",
-   "miles": 3.5,
-   "neighborhood": "South Side",
-   "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
    "id": "lib-main-library-family-storytime-sun-13-30",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -3098,6 +3034,70 @@
    "miles": null,
    "neighborhood": "Northland & Westerville",
    "firstSeen": "2026-12-01 21:53:41"
+  },
+  {
+   "id": "lib-main-library-family-storytime-sat-11-00",
+   "source": "library",
+   "provider": "Columbus Metropolitan Library",
+   "name": "Family Storytime",
+   "category": "Story time",
+   "ages": "Preschool and family",
+   "ageMin": 0,
+   "ageMax": null,
+   "days": [
+    "Sat"
+   ],
+   "startTime": "11:00",
+   "endTime": "11:30",
+   "firstDate": "2026-12-12",
+   "lastDate": "2026-12-12",
+   "sessions": null,
+   "location": "Main Library branch",
+   "address": "96 S Grant Ave, Columbus, OH 43215",
+   "lat": 39.961199462733,
+   "lon": -82.990580352092,
+   "price": "Free",
+   "status": "drop-in",
+   "openings": null,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://events.columbuslibrary.org/event/17561907",
+   "miles": 1.5,
+   "neighborhood": "Downtown & Near East",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "lib-south-high-kids-create-sat-14-00",
+   "source": "library",
+   "provider": "Columbus Metropolitan Library",
+   "name": "Kids Create",
+   "category": "Story time",
+   "ages": "Preschool and family",
+   "ageMin": 0,
+   "ageMax": null,
+   "days": [
+    "Sat"
+   ],
+   "startTime": "14:00",
+   "endTime": "15:00",
+   "firstDate": "2026-12-12",
+   "lastDate": "2026-12-12",
+   "sessions": null,
+   "location": "South High branch",
+   "address": "3540 S High St, Columbus, OH 43207",
+   "lat": 39.889174528675,
+   "lon": -82.997669422075,
+   "price": "Free",
+   "status": "drop-in",
+   "openings": null,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://events.columbuslibrary.org/event/16398853",
+   "miles": 3.5,
+   "neighborhood": "South Side",
+   "firstSeen": "2026-10-30 23:09:05"
   },
   {
    "id": "rec-9784",
@@ -4414,7 +4414,7 @@
    "lon": -83.0911,
    "price": "$136.00 resident, $163.00 non-resident",
    "status": "open",
-   "openings": 15,
+   "openings": 13,
    "opensAt": "2026-11-24 12:30:00",
    "closesAt": "2026-12-20 00:00:00",
    "notes": [],
@@ -4788,6 +4788,38 @@
    "firstSeen": "2026-11-10 12:06:48"
   },
   {
+   "id": "lib-main-library-family-storytime-sweet-treats-sat-11-00",
+   "source": "library",
+   "provider": "Columbus Metropolitan Library",
+   "name": "Family Storytime: Sweet Treats",
+   "category": "Story time",
+   "ages": "Preschool and family",
+   "ageMin": 0,
+   "ageMax": null,
+   "days": [
+    "Sat"
+   ],
+   "startTime": "11:00",
+   "endTime": "11:30",
+   "firstDate": "2026-12-26",
+   "lastDate": "2026-12-26",
+   "sessions": null,
+   "location": "Main Library branch",
+   "address": "96 S Grant Ave, Columbus, OH 43215",
+   "lat": 39.961199462733,
+   "lon": -82.990580352092,
+   "price": "Free",
+   "status": "drop-in",
+   "openings": null,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://events.columbuslibrary.org/event/17562275",
+   "miles": 1.5,
+   "neighborhood": "Downtown & Near East",
+   "firstSeen": "2026-12-06 02:44:51"
+  },
+  {
    "id": "rec-9394",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -4813,7 +4845,7 @@
    "lon": -83.0911,
    "price": "$136.00 resident, $163.00 non-resident",
    "status": "open",
-   "openings": 11,
+   "openings": 9,
    "opensAt": "2026-11-24 12:30:00",
    "closesAt": "2026-12-27 00:00:00",
    "notes": [],
@@ -7825,38 +7857,6 @@
    "miles": 13.2,
    "neighborhood": "Northland & Westerville",
    "firstSeen": "2026-11-04 20:30:00"
-  },
-  {
-   "id": "rec-9440",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "5U (Ages 3-5) Co-ed Basketball at Howard",
-   "category": "Sports",
-   "ages": "Age at least 3 yrs but less than 5y 11m",
-   "ageMin": 36,
-   "ageMax": 71,
-   "days": [
-    "Wed"
-   ],
-   "startTime": "18:00",
-   "endTime": "19:00",
-   "firstDate": "2027-01-13",
-   "lastDate": "2027-02-17",
-   "sessions": 6,
-   "location": "2505 North Cassady Avenue",
-   "address": "2505 North Cassady Avenue",
-   "lat": 40.021280980542,
-   "lon": -82.928756725128,
-   "price": "$50.00 resident, $60.00 non-resident",
-   "status": "open",
-   "openings": 6,
-   "opensAt": "2026-10-20 12:30:00",
-   "closesAt": "2026-12-05 23:59:00",
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9440?onlineSiteId=0&from_original_cui=true",
-   "miles": 6.6,
-   "neighborhood": "Linden & Northeast",
-   "firstSeen": "2026-10-30 23:09:05"
   },
   {
    "id": "rec-9603",
@@ -11447,38 +11447,6 @@
    "firstSeen": "2026-11-20 15:28:41"
   },
   {
-   "id": "rec-8166",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "6U (Ages 5-6) Co-ed Basketball at Woodward",
-   "category": "Sports",
-   "ages": "Age at least 5 yrs but less than 7 yrs",
-   "ageMin": 60,
-   "ageMax": 84,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "09:00",
-   "endTime": "10:00",
-   "firstDate": "2027-01-16",
-   "lastDate": "2027-02-20",
-   "sessions": 6,
-   "location": "",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "price": "$50.00 resident, $60.00 non-resident",
-   "status": "open",
-   "openings": 27,
-   "opensAt": "2026-10-20 12:30:00",
-   "closesAt": "2026-12-05 23:59:00",
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/8166?onlineSiteId=0&from_original_cui=true",
-   "miles": null,
-   "neighborhood": "Northland & Westerville",
-   "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
    "id": "rec-9437",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -14922,7 +14890,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-05 19:12:16",
+   "changedAt": "2026-12-06 02:44:51",
    "watchOk": true
   },
   {
@@ -14962,7 +14930,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-05 19:12:16",
+   "changedAt": "2026-12-06 02:44:51",
    "watchOk": true
   },
   {
