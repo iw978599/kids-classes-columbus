@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-06 12:57:40",
+ "checkedAt": "2026-12-06 19:20:00",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 346,
-   "lastSuccess": "2026-12-06 12:57:40"
+   "lastSuccess": "2026-12-06 19:20:00"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-06 12:57:40"
+   "lastSuccess": "2026-12-06 19:20:00"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 1,
-   "lastSuccess": "2026-12-06 12:57:40"
+   "lastSuccess": "2026-12-06 19:20:00"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-06 12:57:40"
+   "lastSuccess": "2026-12-06 19:20:00"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 97,
-   "lastSuccess": "2026-12-06 12:57:40"
+   "lastSuccess": "2026-12-06 19:20:00"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 20,
-   "lastSuccess": "2026-12-06 12:57:40"
+   "lastSuccess": "2026-12-06 19:20:00"
   }
  },
  "items": [
@@ -2289,7 +2289,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 19,
+   "openings": 18,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -2321,7 +2321,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 20,
+   "openings": 18,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -3122,7 +3122,7 @@
    "lon": -82.985316625099,
    "price": "Free",
    "status": "open",
-   "openings": 63,
+   "openings": 62,
    "opensAt": "2026-11-17 00:00:00",
    "closesAt": null,
    "notes": [],
@@ -3155,7 +3155,7 @@
    "lon": -82.985316625099,
    "price": "Free",
    "status": "contact",
-   "openings": 11,
+   "openings": 10,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -3188,7 +3188,7 @@
    "lon": -82.985316625099,
    "price": "Free",
    "status": "open",
-   "openings": 6,
+   "openings": 5,
    "opensAt": "2026-10-24 09:00:00",
    "closesAt": null,
    "notes": [],
@@ -3253,7 +3253,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 10,
+   "openings": 9,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -3477,7 +3477,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 16,
+   "openings": 14,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -3802,7 +3802,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 11,
+   "openings": 10,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -14930,7 +14930,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-06 12:57:40",
+   "changedAt": "2026-12-06 19:20:00",
    "watchOk": true
   },
   {
