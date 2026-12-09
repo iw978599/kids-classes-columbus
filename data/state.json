@@ -2485,7 +2485,7 @@
   },
   "rec-9976": {
    "firstSeen": "2026-11-19 15:44:34",
-   "full": false,
+   "full": true,
    "spotOpenedAt": "2026-11-19 21:23:16"
   },
   "jr-506905-22124746": {
@@ -2983,12 +2983,156 @@
   "bex-148918": {
    "firstSeen": "2026-12-09 00:53:09",
    "full": false
+  },
+  "bex-148731": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148734": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148736": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148735": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148751": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148753": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148752": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148648": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148725": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148727": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148729": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148722": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148724": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148825": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148827": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148653": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148718": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148717": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148713": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148716": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148685": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148873": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148874": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148865": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148869": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148711": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148812": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148814": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148651": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148679": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148848": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148674": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148705": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148710": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148699": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
+  },
+  "bex-148703": {
+   "firstSeen": "2026-12-09 16:15:44",
+   "full": false
   }
  },
  "watch": {
   "little-movers": {
-   "hash": "f8a586a1d0cdc847",
-   "changedAt": "2026-11-04 14:51:02",
+   "hash": "bd49cd32dec8bcfb",
+   "changedAt": "2026-12-09 16:15:44",
    "ok": true
   },
   "jcc-swim": {
@@ -3002,8 +3146,8 @@
    "ok": true
   },
   "osu-cms": {
-   "hash": "1286dcc1ef3d84ff",
-   "changedAt": "2026-12-01 00:52:01",
+   "hash": "20d8e673497346f2",
+   "changedAt": "2026-12-09 16:15:44",
    "ok": true
   },
   "soccer-shots": {
@@ -3033,8 +3177,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "e947d53d25185263",
-   "changedAt": "2026-12-09 00:53:09",
+   "hash": "3bc4e412c4d6acf2",
+   "changedAt": "2026-12-09 16:15:44",
    "ok": true
   },
   "learn-sing-grow": {
