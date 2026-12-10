@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-09 16:15:44",
+ "checkedAt": "2026-12-10 04:47:44",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -23,38 +23,38 @@
   "rec": {
    "label": "Columbus Rec & Parks",
    "ok": true,
-   "count": 339,
-   "lastSuccess": "2026-12-09 16:15:44"
+   "count": 336,
+   "lastSuccess": "2026-12-10 04:47:44"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-09 16:15:44"
+   "lastSuccess": "2026-12-10 04:47:44"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 38,
-   "lastSuccess": "2026-12-09 16:15:44"
+   "lastSuccess": "2026-12-10 04:47:44"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-09 16:15:44"
+   "lastSuccess": "2026-12-10 04:47:44"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
-   "count": 92,
-   "lastSuccess": "2026-12-09 16:15:44"
+   "count": 91,
+   "lastSuccess": "2026-12-10 04:47:44"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
-   "count": 19,
-   "lastSuccess": "2026-12-09 16:15:44"
+   "count": 17,
+   "lastSuccess": "2026-12-10 04:47:44"
   }
  },
  "items": [
@@ -2139,70 +2139,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "lib-main-library-family-storytime-wed-10-30",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Family Storytime",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Wed"
-   ],
-   "startTime": "10:30",
-   "endTime": "11:00",
-   "firstDate": "2026-12-09",
-   "lastDate": "2026-12-09",
-   "sessions": null,
-   "location": "Main Library branch",
-   "address": "96 S Grant Ave, Columbus, OH 43215",
-   "lat": 39.961199462733,
-   "lon": -82.990580352092,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/17561904",
-   "miles": 1.5,
-   "neighborhood": "Downtown & Near East",
-   "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
-   "id": "lib-marion-franklin-kids-create-wed-16-30",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Kids Create",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Wed"
-   ],
-   "startTime": "16:30",
-   "endTime": "17:30",
-   "firstDate": "2026-12-09",
-   "lastDate": "2026-12-09",
-   "sessions": null,
-   "location": "Marion-Franklin branch",
-   "address": "2740 Lockbourne Rd, Columbus, OH 43207",
-   "lat": 39.910017375539,
-   "lon": -82.96633291529,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/16340544",
-   "miles": 2.5,
-   "neighborhood": "South Side",
-   "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
    "id": "lib-main-library-family-storytime-thu-10-30",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -2232,38 +2168,6 @@
    "url": "https://events.columbuslibrary.org/event/17561905",
    "miles": 1.5,
    "neighborhood": "Downtown & Near East",
-   "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
-   "id": "jr-opengym-wendy-s-gymnastics-thu-6-30pm",
-   "source": "jackrabbit",
-   "provider": "Wendy's Gymnastics",
-   "name": "Open gym - Thurs @ 6:30pm",
-   "category": "Gymnastics",
-   "ages": "1 yr - 12 yrs",
-   "ageMin": 12,
-   "ageMax": 156,
-   "days": [
-    "Thu"
-   ],
-   "startTime": "18:30",
-   "endTime": "19:15",
-   "firstDate": "2026-12-10",
-   "lastDate": "2026-12-10",
-   "sessions": null,
-   "location": "Wendy's Gymnastics",
-   "address": "2460 Wood Ave, Columbus, OH 43221",
-   "lat": 40.009629846106,
-   "lon": -83.034094847396,
-   "price": "$15.00 tuition",
-   "status": "open",
-   "openings": 12,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22605974&loc=",
-   "miles": 5.3,
-   "neighborhood": "Upper Arlington",
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
@@ -2611,7 +2515,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 6,
+   "openings": 16,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -2899,7 +2803,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 10,
+   "openings": 4,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -3256,7 +3160,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 17,
+   "openings": 10,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -3640,7 +3544,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 14,
+   "openings": 13,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -3803,7 +3707,7 @@
    "lon": -83.0911,
    "price": "$136.00 resident, $163.00 non-resident",
    "status": "open",
-   "openings": 13,
+   "openings": 12,
    "opensAt": "2026-11-24 12:30:00",
    "closesAt": "2026-12-20 00:00:00",
    "notes": [],
@@ -3838,7 +3742,7 @@
    "lon": -82.928756725128,
    "price": "Free",
    "status": "open",
-   "openings": 5,
+   "openings": 4,
    "opensAt": "2026-11-24 12:30:00",
    "closesAt": null,
    "notes": [],
@@ -3912,6 +3816,41 @@
    "firstSeen": "2026-11-24 18:56:05"
   },
   {
+   "id": "rec-8291",
+   "source": "rec",
+   "provider": "Columbus Rec & Parks",
+   "name": "School's Out Winter (Glenwood)",
+   "category": "Other",
+   "ages": "Age at least 6 yrs but less than 12 yrs",
+   "ageMin": 72,
+   "ageMax": 144,
+   "days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu"
+   ],
+   "startTime": "08:00",
+   "endTime": "17:00",
+   "firstDate": "2026-12-21",
+   "lastDate": "2027-01-04",
+   "sessions": 9,
+   "location": "Glenwood Park",
+   "address": "1888 Fairmont Ave, Columbus, OH 43223",
+   "lat": 39.9556169,
+   "lon": -83.048891,
+   "price": "Free",
+   "status": "open",
+   "openings": 16,
+   "opensAt": "2026-10-27 12:30:00",
+   "closesAt": null,
+   "notes": [],
+   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/8291?onlineSiteId=0&from_original_cui=true",
+   "miles": 3.1,
+   "neighborhood": "Franklinton & West Side",
+   "firstSeen": "2026-12-10 04:47:44"
+  },
+  {
    "id": "rec-8290",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -3969,7 +3908,7 @@
    "lon": null,
    "price": "Free",
    "status": "open",
-   "openings": 3,
+   "openings": 2,
    "opensAt": "2026-11-30 11:00:00",
    "closesAt": null,
    "notes": [],
@@ -4004,7 +3943,7 @@
    "lon": null,
    "price": "Free",
    "status": "open",
-   "openings": 12,
+   "openings": 10,
    "opensAt": "2026-11-07 12:30:00",
    "closesAt": null,
    "notes": [],
@@ -15628,7 +15567,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-09 16:15:44",
+   "changedAt": "2026-12-10 04:47:44",
    "watchOk": true
   },
   {
