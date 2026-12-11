@@ -3155,6 +3155,14 @@
   "jr-opengym-wendy-s-gymnastics-wed-6-00pm-jump-jingle-": {
    "firstSeen": "2026-12-11 00:56:56",
    "full": false
+  },
+  "jr-506905-22125301": {
+   "firstSeen": "2026-12-11 18:40:50",
+   "full": false
+  },
+  "jr-506905-22179898": {
+   "firstSeen": "2026-12-11 18:40:50",
+   "full": false
   }
  },
  "watch": {
@@ -3174,8 +3182,8 @@
    "ok": true
   },
   "osu-cms": {
-   "hash": "20d8e673497346f2",
-   "changedAt": "2026-12-09 16:15:44",
+   "hash": "353e9fc050c44b99",
+   "changedAt": "2026-12-11 18:40:50",
    "ok": true
   },
   "soccer-shots": {
@@ -3184,8 +3192,8 @@
    "ok": true
   },
   "zoo": {
-   "hash": "8ad815f86d519ccf",
-   "changedAt": "2026-12-05 19:12:16",
+   "hash": "3d1d0244a6e03580",
+   "changedAt": "2026-12-11 18:40:50",
    "ok": true
   },
   "metro-parks": {
@@ -3205,8 +3213,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "0d672fd2d2f68129",
-   "changedAt": "2026-12-11 00:56:56",
+   "hash": "a9e3feb5bfdeae19",
+   "changedAt": "2026-12-11 18:40:50",
    "ok": true
   },
   "learn-sing-grow": {
@@ -3220,8 +3228,8 @@
    "ok": true
   },
   "camp-columbus": {
-   "hash": "f2f04f3f93d4fc63",
-   "changedAt": "2026-12-02 21:33:43",
+   "hash": "383de60c7214fdb2",
+   "changedAt": "2026-12-11 18:40:50",
    "ok": true
   },
   "camp-relate-grow": {
