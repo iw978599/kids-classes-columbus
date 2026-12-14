@@ -1925,7 +1925,7 @@
   },
   "rec-9728": {
    "firstSeen": "2026-11-10 12:06:48",
-   "full": false
+   "full": true
   },
   "rec-9729": {
    "firstSeen": "2026-11-10 12:06:48",
@@ -2934,7 +2934,7 @@
   },
   "rec-10273": {
    "firstSeen": "2026-12-04 17:33:53",
-   "full": false
+   "full": true
   },
   "rec-10269": {
    "firstSeen": "2026-12-04 17:33:53",
@@ -3167,6 +3167,18 @@
   "lib-main-library-family-storytime-winter-wonderland-sat-11-00": {
    "firstSeen": "2026-12-13 00:59:08",
    "full": false
+  },
+  "jr-506905-22123068": {
+   "firstSeen": "2026-12-14 09:24:01",
+   "full": false
+  },
+  "jr-506905-22125156": {
+   "firstSeen": "2026-12-14 09:24:01",
+   "full": false
+  },
+  "lib-main-library-family-storytime-winter-wonderland-sun-13-30": {
+   "firstSeen": "2026-12-14 09:24:01",
+   "full": false
   }
  },
  "watch": {
@@ -3207,8 +3219,8 @@
    "error": "HTTP 403 for https://ohfranklinctyweb.myvscloud.com/wbwsc/ohfranklinctywt.wsc/search.html?module=AR&type=preschool"
   },
   "fpc": {
-   "hash": "cf7acdd4f2fe9fa6",
-   "changedAt": "2026-12-13 16:51:30",
+   "hash": "ec4b9a5caf93022d",
+   "changedAt": "2026-12-14 09:24:01",
    "ok": true
   },
   "ua-rec": {
@@ -3217,8 +3229,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "5027ec97b52e1bf4",
-   "changedAt": "2026-12-13 16:51:30",
+   "hash": "374d8e63574a40f8",
+   "changedAt": "2026-12-14 09:24:01",
    "ok": true
   },
   "learn-sing-grow": {
