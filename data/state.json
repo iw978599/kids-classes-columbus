@@ -3179,6 +3179,70 @@
   "lib-main-library-family-storytime-winter-wonderland-sun-13-30": {
    "firstSeen": "2026-12-14 09:24:01",
    "full": false
+  },
+  "rec-10388": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10392": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-7878": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10377": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10379": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10402": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10380": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10383": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-8043": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10384": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10415": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-8046": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10385": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10386": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "rec-10389": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
+  },
+  "lib-parsons-family-storytime-mon-10-30": {
+   "firstSeen": "2026-12-15 07:04:00",
+   "full": false
   }
  },
  "watch": {
@@ -3229,8 +3293,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "374d8e63574a40f8",
-   "changedAt": "2026-12-14 09:24:01",
+   "hash": "6e338b02542bd850",
+   "changedAt": "2026-12-15 07:04:00",
    "ok": true
   },
   "learn-sing-grow": {
@@ -3264,8 +3328,8 @@
    "ok": true
   },
   "camp-cct": {
-   "hash": "68e65594dc31f3ce",
-   "changedAt": "2026-11-20 21:25:31",
+   "hash": "319e9bdc723734aa",
+   "changedAt": "2026-12-15 07:04:00",
    "ok": true
   },
   "camp-jcc": {
