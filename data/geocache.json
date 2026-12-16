@@ -110,5 +110,13 @@
  "1113 Parsons Ave, Columbus, OH 43206": {
   "lat": 39.940820988889,
   "lon": -82.983293691639
+ },
+ "Ottawa Lodge - 3220 Indian Village Rd": {
+  "lat": 40.020066906843,
+  "lon": -83.097413450562
+ },
+ "Antrim Park - 5800 Olentangy River Rd": {
+  "lat": 40.079322139919,
+  "lon": -83.038987943917
  }
 }

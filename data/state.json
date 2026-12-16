@@ -2658,7 +2658,7 @@
   },
   "rec-10112": {
    "firstSeen": "2026-11-24 18:56:05",
-   "full": false
+   "full": true
   },
   "lib-main-library-kids-create-snowman-photo-frames-tue-16-00": {
    "firstSeen": "2026-11-25 03:45:32",
@@ -3243,6 +3243,90 @@
   "lib-parsons-family-storytime-mon-10-30": {
    "firstSeen": "2026-12-15 07:04:00",
    "full": false
+  },
+  "rec-9661": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9628": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9662": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9629": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9664": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9630": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9665": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9631": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9666": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9632": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9667": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9634": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9668": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9636": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9669": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9637": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9670": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "rec-9638": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "jr-506905-22124753": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "jr-506905-22125184": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
+  },
+  "lib-south-high-snowy-storytime-spectacular-tue-10-00": {
+   "firstSeen": "2026-12-16 00:59:35",
+   "full": false
   }
  },
  "watch": {
@@ -3283,8 +3367,8 @@
    "error": "HTTP 403 for https://ohfranklinctyweb.myvscloud.com/wbwsc/ohfranklinctywt.wsc/search.html?module=AR&type=preschool"
   },
   "fpc": {
-   "hash": "ec4b9a5caf93022d",
-   "changedAt": "2026-12-14 09:24:01",
+   "hash": "9171e18c761c4afc",
+   "changedAt": "2026-12-16 00:59:35",
    "ok": true
   },
   "ua-rec": {
@@ -3293,8 +3377,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "6e338b02542bd850",
-   "changedAt": "2026-12-15 07:04:00",
+   "hash": "fcea1d5c9cd53926",
+   "changedAt": "2026-12-16 00:59:35",
    "ok": true
   },
   "learn-sing-grow": {
