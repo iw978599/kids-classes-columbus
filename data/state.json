@@ -2978,7 +2978,7 @@
   },
   "rec-10329": {
    "firstSeen": "2026-12-09 00:53:09",
-   "full": false
+   "full": true
   },
   "bex-148918": {
    "firstSeen": "2026-12-09 00:53:09",
@@ -3351,8 +3351,8 @@
    "ok": true
   },
   "soccer-shots": {
-   "hash": "ed2c24f85da7ef4a",
-   "changedAt": "2026-12-01 00:52:01",
+   "hash": "f9af013ec00e76be",
+   "changedAt": "2026-12-16 19:16:21",
    "ok": true
   },
   "zoo": {
@@ -3377,8 +3377,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "d24cda4cfb4f3331",
-   "changedAt": "2026-12-16 12:21:57",
+   "hash": "430eee3a24a5d148",
+   "changedAt": "2026-12-16 19:16:21",
    "ok": true
   },
   "learn-sing-grow": {
@@ -3397,8 +3397,8 @@
    "ok": true
   },
   "camp-relate-grow": {
-   "hash": "7fddb1e43f25304c",
-   "changedAt": "2026-12-16 12:21:57",
+   "hash": "a713c63d9f1b53c7",
+   "changedAt": "2026-12-16 19:16:21",
    "ok": true
   },
   "camp-audubon": {
@@ -3412,8 +3412,8 @@
    "ok": true
   },
   "camp-cct": {
-   "hash": "319e9bdc723734aa",
-   "changedAt": "2026-12-15 07:04:00",
+   "hash": "19afa2350768eebb",
+   "changedAt": "2026-12-16 19:16:21",
    "ok": true
   },
   "camp-jcc": {
