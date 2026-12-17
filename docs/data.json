@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-17 08:21:17",
+ "checkedAt": "2026-12-17 14:46:34",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 355,
-   "lastSuccess": "2026-12-17 08:21:17"
+   "lastSuccess": "2026-12-17 14:46:34"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-17 08:21:17"
+   "lastSuccess": "2026-12-17 14:46:34"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-17 08:21:17"
+   "lastSuccess": "2026-12-17 14:46:34"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-17 08:21:17"
+   "lastSuccess": "2026-12-17 14:46:34"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
-   "count": 67,
-   "lastSuccess": "2026-12-17 08:21:17"
+   "count": 68,
+   "lastSuccess": "2026-12-17 14:46:34"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
-   "count": 19,
-   "lastSuccess": "2026-12-17 08:21:17"
+   "count": 18,
+   "lastSuccess": "2026-12-17 14:46:34"
   }
  },
  "items": [
@@ -726,6 +726,38 @@
    "closesAt": null,
    "notes": [],
    "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22123252&loc=",
+   "miles": 5.3,
+   "neighborhood": "Upper Arlington",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "jr-506905-22122865",
+   "source": "jackrabbit",
+   "provider": "Wendy's Gymnastics",
+   "name": "TUMBLE TOT 1&2 - Thurs @ 10:00am",
+   "category": "Gymnastics",
+   "ages": "10 mos - 2 yrs",
+   "ageMin": 10,
+   "ageMax": 36,
+   "days": [
+    "Thu"
+   ],
+   "startTime": "10:00",
+   "endTime": "10:40",
+   "firstDate": "2026-08-31",
+   "lastDate": "2027-05-28",
+   "sessions": null,
+   "location": "Wendy's Gymnastics",
+   "address": "2460 Wood Ave, Columbus, OH 43221",
+   "lat": 40.009629846106,
+   "lon": -83.034094847396,
+   "price": "$99.00 tuition",
+   "status": "anytime",
+   "openings": 1,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22122865&loc=",
    "miles": 5.3,
    "neighborhood": "Upper Arlington",
    "firstSeen": "2026-10-30 23:09:05"
@@ -2356,7 +2388,7 @@
    "lon": -83.0911,
    "price": "$136.00 resident, $163.00 non-resident",
    "status": "open",
-   "openings": 4,
+   "openings": 8,
    "opensAt": "2026-11-24 12:30:00",
    "closesAt": "2026-12-20 00:00:00",
    "notes": [],
@@ -2423,7 +2455,7 @@
    "lon": -83.048891,
    "price": "Free",
    "status": "open",
-   "openings": 10,
+   "openings": 9,
    "opensAt": "2026-10-27 12:30:00",
    "closesAt": null,
    "notes": [],
@@ -2851,7 +2883,7 @@
    "lon": -83.0911,
    "price": "$136.00 resident, $163.00 non-resident",
    "status": "open",
-   "openings": 5,
+   "openings": 10,
    "opensAt": "2026-11-24 12:30:00",
    "closesAt": "2026-12-27 00:00:00",
    "notes": [],
@@ -3147,38 +3179,6 @@
    "miles": 1.5,
    "neighborhood": "Downtown & Near East",
    "firstSeen": "2026-12-14 09:24:01"
-  },
-  {
-   "id": "lib-parsons-family-storytime-mon-10-30",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Family Storytime",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Mon"
-   ],
-   "startTime": "10:30",
-   "endTime": "11:00",
-   "firstDate": "2027-01-04",
-   "lastDate": "2027-01-04",
-   "sessions": null,
-   "location": "Parsons branch",
-   "address": "1113 Parsons Ave, Columbus, OH 43206",
-   "lat": 39.940820988889,
-   "lon": -82.983293691639,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/17650753",
-   "miles": 0.5,
-   "neighborhood": "German Village & Merion Village",
-   "firstSeen": "2026-12-15 07:04:00"
   },
   {
    "id": "lib-marion-franklin-family-storytime-tue-10-00",
@@ -15495,7 +15495,7 @@
    "verified": "2026-10-30",
    "miles": null,
    "neighborhood": "Other locations",
-   "changedAt": "2026-12-16 19:16:21",
+   "changedAt": "2026-12-17 14:46:34",
    "watchOk": true
   },
   {
@@ -15595,7 +15595,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-17 08:21:17",
+   "changedAt": "2026-12-17 14:46:34",
    "watchOk": true
   },
   {
