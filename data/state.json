@@ -3327,6 +3327,10 @@
   "lib-south-high-snowy-storytime-spectacular-tue-10-00": {
    "firstSeen": "2026-12-16 00:59:35",
    "full": false
+  },
+  "jr-506905-22123502": {
+   "firstSeen": "2026-12-17 19:43:34",
+   "full": false
   }
  },
  "watch": {
@@ -3356,8 +3360,8 @@
    "ok": true
   },
   "zoo": {
-   "hash": "739612bf762449f1",
-   "changedAt": "2026-12-13 00:59:08",
+   "hash": "3d1d0244a6e03580",
+   "changedAt": "2026-12-17 19:43:34",
    "ok": true
   },
   "metro-parks": {
@@ -3367,8 +3371,8 @@
    "error": "HTTP 403 for https://ohfranklinctyweb.myvscloud.com/wbwsc/ohfranklinctywt.wsc/search.html?module=AR&type=preschool"
   },
   "fpc": {
-   "hash": "9171e18c761c4afc",
-   "changedAt": "2026-12-16 00:59:35",
+   "hash": "2cb1c500e8b5af5b",
+   "changedAt": "2026-12-17 19:43:34",
    "ok": true
   },
   "ua-rec": {
@@ -3377,8 +3381,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "16f15b2c49053268",
-   "changedAt": "2026-12-17 14:46:34",
+   "hash": "f67df2f32ce8a92a",
+   "changedAt": "2026-12-17 19:43:34",
    "ok": true
   },
   "learn-sing-grow": {

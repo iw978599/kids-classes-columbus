@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-17 14:46:34",
+ "checkedAt": "2026-12-17 19:43:34",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 355,
-   "lastSuccess": "2026-12-17 14:46:34"
+   "lastSuccess": "2026-12-17 19:43:34"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-17 14:46:34"
+   "lastSuccess": "2026-12-17 19:43:34"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-17 14:46:34"
+   "lastSuccess": "2026-12-17 19:43:34"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-17 14:46:34"
+   "lastSuccess": "2026-12-17 19:43:34"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
-   "count": 68,
-   "lastSuccess": "2026-12-17 14:46:34"
+   "count": 69,
+   "lastSuccess": "2026-12-17 19:43:34"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 18,
-   "lastSuccess": "2026-12-17 14:46:34"
+   "lastSuccess": "2026-12-17 19:43:34"
   }
  },
  "items": [
@@ -625,7 +625,7 @@
    "lon": -83.034094847396,
    "price": "$99.00 tuition",
    "status": "anytime",
-   "openings": 3,
+   "openings": 2,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -1201,7 +1201,7 @@
    "lon": -83.034094847396,
    "price": "$99.00 tuition",
    "status": "anytime",
-   "openings": 1,
+   "openings": 2,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -1691,6 +1691,38 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
+   "id": "jr-506905-22123502",
+   "source": "jackrabbit",
+   "provider": "Wendy's Gymnastics",
+   "name": "TUMBLE TOT 3&4 - Thurs @ 5:00pm",
+   "category": "Gymnastics",
+   "ages": "2 yrs 10 mos - 4 yrs",
+   "ageMin": 34,
+   "ageMax": 60,
+   "days": [
+    "Thu"
+   ],
+   "startTime": "17:00",
+   "endTime": "17:40",
+   "firstDate": "2026-08-31",
+   "lastDate": "2027-05-28",
+   "sessions": null,
+   "location": "Wendy's Gymnastics",
+   "address": "2460 Wood Ave, Columbus, OH 43221",
+   "lat": 40.009629846106,
+   "lon": -83.034094847396,
+   "price": "$99.00 tuition",
+   "status": "anytime",
+   "openings": 1,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22123502&loc=",
+   "miles": 5.3,
+   "neighborhood": "Upper Arlington",
+   "firstSeen": "2026-12-17 19:43:34"
+  },
+  {
    "id": "jr-506905-22123049",
    "source": "jackrabbit",
    "provider": "Wendy's Gymnastics",
@@ -2161,7 +2193,7 @@
    "lon": -83.034094847396,
    "price": "$109.00 tuition",
    "status": "anytime",
-   "openings": 3,
+   "openings": 2,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -15515,7 +15547,7 @@
    "lon": -83.112805247906,
    "miles": 15.9,
    "neighborhood": "Powell",
-   "changedAt": "2026-12-13 00:59:08",
+   "changedAt": "2026-12-17 19:43:34",
    "watchOk": true
   },
   {
@@ -15555,7 +15587,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-16 00:59:35",
+   "changedAt": "2026-12-17 19:43:34",
    "watchOk": true
   },
   {
@@ -15595,7 +15627,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-17 14:46:34",
+   "changedAt": "2026-12-17 19:43:34",
    "watchOk": true
   },
   {
