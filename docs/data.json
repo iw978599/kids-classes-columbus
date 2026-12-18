@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-18 12:44:39",
+ "checkedAt": "2026-12-18 17:07:39",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 354,
-   "lastSuccess": "2026-12-18 12:44:39"
+   "lastSuccess": "2026-12-18 17:07:39"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-18 12:44:39"
+   "lastSuccess": "2026-12-18 17:07:39"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-18 12:44:39"
+   "lastSuccess": "2026-12-18 17:07:39"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-18 12:44:39"
+   "lastSuccess": "2026-12-18 17:07:39"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
-   "count": 73,
-   "lastSuccess": "2026-12-18 12:44:39"
+   "count": 71,
+   "lastSuccess": "2026-12-18 17:07:39"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 19,
-   "lastSuccess": "2026-12-18 12:44:39"
+   "lastSuccess": "2026-12-18 17:07:39"
   }
  },
  "items": [
@@ -1627,38 +1627,6 @@
    "firstSeen": "2026-11-13 14:49:34"
   },
   {
-   "id": "jr-506905-22123489",
-   "source": "jackrabbit",
-   "provider": "Wendy's Gymnastics",
-   "name": "TUMBLE TOT 3&4 - Mon @ 4:30pm",
-   "category": "Gymnastics",
-   "ages": "2 yrs 10 mos - 4 yrs",
-   "ageMin": 34,
-   "ageMax": 60,
-   "days": [
-    "Mon"
-   ],
-   "startTime": "16:30",
-   "endTime": "17:10",
-   "firstDate": "2026-08-31",
-   "lastDate": "2027-05-28",
-   "sessions": null,
-   "location": "Wendy's Gymnastics",
-   "address": "2460 Wood Ave, Columbus, OH 43221",
-   "lat": 40.009629846106,
-   "lon": -83.034094847396,
-   "price": "$99.00 tuition",
-   "status": "anytime",
-   "openings": 1,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22123489&loc=",
-   "miles": 5.3,
-   "neighborhood": "Upper Arlington",
-   "firstSeen": "2026-12-11 00:56:56"
-  },
-  {
    "id": "jr-506905-22124737",
    "source": "jackrabbit",
    "provider": "Wendy's Gymnastics",
@@ -2009,38 +1977,6 @@
    "miles": 5.3,
    "neighborhood": "Upper Arlington",
    "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
-   "id": "jr-506905-22124753",
-   "source": "jackrabbit",
-   "provider": "Wendy's Gymnastics",
-   "name": "TUMBLE TOT 4&5 - Mon @ 4:30pm",
-   "category": "Gymnastics",
-   "ages": "3 yrs 10 mos - 5 yrs",
-   "ageMin": 46,
-   "ageMax": 72,
-   "days": [
-    "Mon"
-   ],
-   "startTime": "16:30",
-   "endTime": "17:10",
-   "firstDate": "2026-08-31",
-   "lastDate": "2027-05-28",
-   "sessions": null,
-   "location": "Wendy's Gymnastics",
-   "address": "2460 Wood Ave, Columbus, OH 43221",
-   "lat": 40.009629846106,
-   "lon": -83.034094847396,
-   "price": "$99.00 tuition",
-   "status": "anytime",
-   "openings": 1,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22124753&loc=",
-   "miles": 5.3,
-   "neighborhood": "Upper Arlington",
-   "firstSeen": "2026-12-16 00:59:35"
   },
   {
    "id": "jr-506905-22123072",
@@ -2461,7 +2397,7 @@
    "lon": null,
    "price": "Free",
    "status": "open",
-   "openings": 10,
+   "openings": 3,
    "opensAt": "2026-11-07 12:30:00",
    "closesAt": null,
    "notes": [],
@@ -2496,7 +2432,7 @@
    "lon": -82.9484753,
    "price": "Free",
    "status": "open",
-   "openings": 4,
+   "openings": 3,
    "opensAt": "2026-12-14 12:30:00",
    "closesAt": null,
    "notes": [],
@@ -15755,7 +15691,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-18 12:44:39",
+   "changedAt": "2026-12-18 17:07:39",
    "watchOk": true
   },
   {
@@ -15871,7 +15807,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-18 04:47:16",
+   "changedAt": "2026-12-18 17:07:39",
    "watchOk": true
   },
   {
