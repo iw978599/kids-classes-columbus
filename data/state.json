@@ -3331,6 +3331,10 @@
   "jr-506905-22123502": {
    "firstSeen": "2026-12-17 19:43:34",
    "full": false
+  },
+  "lib-parsons-pajama-storytime-thu-18-30": {
+   "firstSeen": "2026-12-18 04:47:16",
+   "full": false
   }
  },
  "watch": {
@@ -3381,8 +3385,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "f67df2f32ce8a92a",
-   "changedAt": "2026-12-17 19:43:34",
+   "hash": "e1fc763498b4ed09",
+   "changedAt": "2026-12-18 04:47:16",
    "ok": true
   },
   "learn-sing-grow": {
@@ -3406,13 +3410,13 @@
    "ok": true
   },
   "camp-audubon": {
-   "hash": "801b7de82235f534",
-   "changedAt": "2026-12-01 21:53:41",
+   "hash": "de44a268ffa72096",
+   "changedAt": "2026-12-18 04:47:16",
    "ok": true
   },
   "camp-fpc": {
-   "hash": "5f478db3a9950443",
-   "changedAt": "2026-12-13 00:59:08",
+   "hash": "570d231fbe2eddc0",
+   "changedAt": "2026-12-18 04:47:16",
    "ok": true
   },
   "camp-cct": {

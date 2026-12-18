@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-17 19:43:34",
+ "checkedAt": "2026-12-18 04:47:16",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -23,38 +23,38 @@
   "rec": {
    "label": "Columbus Rec & Parks",
    "ok": true,
-   "count": 355,
-   "lastSuccess": "2026-12-17 19:43:34"
+   "count": 354,
+   "lastSuccess": "2026-12-18 04:47:16"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-17 19:43:34"
+   "lastSuccess": "2026-12-18 04:47:16"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-17 19:43:34"
+   "lastSuccess": "2026-12-18 04:47:16"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-17 19:43:34"
+   "lastSuccess": "2026-12-18 04:47:16"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 69,
-   "lastSuccess": "2026-12-17 19:43:34"
+   "lastSuccess": "2026-12-18 04:47:16"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
-   "count": 18,
-   "lastSuccess": "2026-12-17 19:43:34"
+   "count": 19,
+   "lastSuccess": "2026-12-18 04:47:16"
   }
  },
  "items": [
@@ -2235,38 +2235,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "lib-main-library-family-storytime-arctic-animals-thu-10-30",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Family Storytime: Arctic Animals",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Thu"
-   ],
-   "startTime": "10:30",
-   "endTime": "11:00",
-   "firstDate": "2026-12-17",
-   "lastDate": "2026-12-17",
-   "sessions": null,
-   "location": "Main Library branch",
-   "address": "96 S Grant Ave, Columbus, OH 43215",
-   "lat": 39.961199462733,
-   "lon": -82.990580352092,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/17562173",
-   "miles": 1.5,
-   "neighborhood": "Downtown & Near East",
-   "firstSeen": "2026-11-27 07:38:59"
-  },
-  {
    "id": "lib-main-library-family-storytime-arctic-animals-fri-10-30",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -2297,38 +2265,6 @@
    "miles": 1.5,
    "neighborhood": "Downtown & Near East",
    "firstSeen": "2026-11-28 02:57:56"
-  },
-  {
-   "id": "rec-7150",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "School's Out-Far East-Winter",
-   "category": "Other",
-   "ages": "Age at least 6 yrs but less than 13 yrs",
-   "ageMin": 72,
-   "ageMax": 156,
-   "days": [
-    "Weekdays"
-   ],
-   "startTime": "08:00",
-   "endTime": "16:00",
-   "firstDate": "2026-12-18",
-   "lastDate": "2026-12-31",
-   "sessions": 9,
-   "location": "Big Walnut Park",
-   "address": "1826 Lattimer Dr, Columbus, OH 43227",
-   "lat": 40.069,
-   "lon": -83.0911,
-   "price": "Free",
-   "status": "open",
-   "openings": 1,
-   "opensAt": "2026-12-01 12:30:00",
-   "closesAt": null,
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/7150?onlineSiteId=0&from_original_cui=true",
-   "miles": 10.3,
-   "neighborhood": "East Side",
-   "firstSeen": "2026-11-02 01:19:31"
   },
   {
    "id": "lib-main-library-family-storytime-arctic-animals-sat-11-00",
@@ -3403,6 +3339,70 @@
    "miles": 5,
    "neighborhood": "Short North & Campus",
    "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "lib-main-library-family-storytime-thu-10-30",
+   "source": "library",
+   "provider": "Columbus Metropolitan Library",
+   "name": "Family Storytime",
+   "category": "Story time",
+   "ages": "Preschool and family",
+   "ageMin": 0,
+   "ageMax": null,
+   "days": [
+    "Thu"
+   ],
+   "startTime": "10:30",
+   "endTime": "11:00",
+   "firstDate": "2027-01-07",
+   "lastDate": "2027-01-07",
+   "sessions": null,
+   "location": "Main Library branch",
+   "address": "96 S Grant Ave, Columbus, OH 43215",
+   "lat": 39.961199462733,
+   "lon": -82.990580352092,
+   "price": "Free",
+   "status": "drop-in",
+   "openings": null,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://events.columbuslibrary.org/event/17546979",
+   "miles": 1.5,
+   "neighborhood": "Downtown & Near East",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "lib-parsons-pajama-storytime-thu-18-30",
+   "source": "library",
+   "provider": "Columbus Metropolitan Library",
+   "name": "Pajama Storytime",
+   "category": "Story time",
+   "ages": "Preschool and family",
+   "ageMin": 0,
+   "ageMax": null,
+   "days": [
+    "Thu"
+   ],
+   "startTime": "18:30",
+   "endTime": "19:00",
+   "firstDate": "2027-01-07",
+   "lastDate": "2027-01-07",
+   "sessions": null,
+   "location": "Parsons branch",
+   "address": "1113 Parsons Ave, Columbus, OH 43206",
+   "lat": 39.940820988889,
+   "lon": -82.983293691639,
+   "price": "Free",
+   "status": "drop-in",
+   "openings": null,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://events.columbuslibrary.org/event/17650819",
+   "miles": 0.5,
+   "neighborhood": "German Village & Merion Village",
+   "firstSeen": "2026-12-18 04:47:16"
   },
   {
    "id": "rec-9198",
@@ -15627,7 +15627,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-17 19:43:34",
+   "changedAt": "2026-12-18 04:47:16",
    "watchOk": true
   },
   {
@@ -15722,7 +15722,7 @@
    "lon": -82.982844283914,
    "miles": 0.6,
    "neighborhood": "German Village & Merion Village",
-   "changedAt": "2026-12-01 21:53:41",
+   "changedAt": "2026-12-18 04:47:16",
    "watchOk": true
   },
   {
@@ -15743,7 +15743,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-13 00:59:08",
+   "changedAt": "2026-12-18 04:47:16",
    "watchOk": true
   },
   {
