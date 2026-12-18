@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-18 04:47:16",
+ "checkedAt": "2026-12-18 12:44:39",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 354,
-   "lastSuccess": "2026-12-18 04:47:16"
+   "lastSuccess": "2026-12-18 12:44:39"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-18 04:47:16"
+   "lastSuccess": "2026-12-18 12:44:39"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-18 04:47:16"
+   "lastSuccess": "2026-12-18 12:44:39"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-18 04:47:16"
+   "lastSuccess": "2026-12-18 12:44:39"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
-   "count": 69,
-   "lastSuccess": "2026-12-18 04:47:16"
+   "count": 73,
+   "lastSuccess": "2026-12-18 12:44:39"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 19,
-   "lastSuccess": "2026-12-18 04:47:16"
+   "lastSuccess": "2026-12-18 12:44:39"
   }
  },
  "items": [
@@ -657,7 +657,7 @@
    "lon": -83.034094847396,
    "price": "$99.00 tuition",
    "status": "anytime",
-   "openings": 1,
+   "openings": 2,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -1689,38 +1689,6 @@
    "miles": 5.3,
    "neighborhood": "Upper Arlington",
    "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
-   "id": "jr-506905-22123502",
-   "source": "jackrabbit",
-   "provider": "Wendy's Gymnastics",
-   "name": "TUMBLE TOT 3&4 - Thurs @ 5:00pm",
-   "category": "Gymnastics",
-   "ages": "2 yrs 10 mos - 4 yrs",
-   "ageMin": 34,
-   "ageMax": 60,
-   "days": [
-    "Thu"
-   ],
-   "startTime": "17:00",
-   "endTime": "17:40",
-   "firstDate": "2026-08-31",
-   "lastDate": "2027-05-28",
-   "sessions": null,
-   "location": "Wendy's Gymnastics",
-   "address": "2460 Wood Ave, Columbus, OH 43221",
-   "lat": 40.009629846106,
-   "lon": -83.034094847396,
-   "price": "$99.00 tuition",
-   "status": "anytime",
-   "openings": 1,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22123502&loc=",
-   "miles": 5.3,
-   "neighborhood": "Upper Arlington",
-   "firstSeen": "2026-12-17 19:43:34"
   },
   {
    "id": "jr-506905-22123049",
@@ -3149,6 +3117,70 @@
    "firstSeen": "2026-12-14 09:24:01"
   },
   {
+   "id": "jr-opengym-wendy-s-gymnastics-mon-10-00am",
+   "source": "jackrabbit",
+   "provider": "Wendy's Gymnastics",
+   "name": "Open gym - Mon @ 10:00am",
+   "category": "Gymnastics",
+   "ages": "1 yr - 12 yrs",
+   "ageMin": 12,
+   "ageMax": 156,
+   "days": [
+    "Mon"
+   ],
+   "startTime": "10:00",
+   "endTime": "10:45",
+   "firstDate": "2027-01-04",
+   "lastDate": "2027-01-04",
+   "sessions": null,
+   "location": "Wendy's Gymnastics",
+   "address": "2460 Wood Ave, Columbus, OH 43221",
+   "lat": 40.009629846106,
+   "lon": -83.034094847396,
+   "price": "$15.00 tuition",
+   "status": "open",
+   "openings": 20,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22708500&loc=",
+   "miles": 5.3,
+   "neighborhood": "Upper Arlington",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "jr-opengym-wendy-s-gymnastics-mon-9-15am",
+   "source": "jackrabbit",
+   "provider": "Wendy's Gymnastics",
+   "name": "Open gym - Mon @ 9:15am",
+   "category": "Gymnastics",
+   "ages": "1 yr - 12 yrs",
+   "ageMin": 12,
+   "ageMax": 156,
+   "days": [
+    "Mon"
+   ],
+   "startTime": "09:15",
+   "endTime": "10:00",
+   "firstDate": "2027-01-04",
+   "lastDate": "2027-01-04",
+   "sessions": null,
+   "location": "Wendy's Gymnastics",
+   "address": "2460 Wood Ave, Columbus, OH 43221",
+   "lat": 40.009629846106,
+   "lon": -83.034094847396,
+   "price": "$15.00 tuition",
+   "status": "open",
+   "openings": 20,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22708499&loc=",
+   "miles": 5.3,
+   "neighborhood": "Upper Arlington",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
    "id": "lib-marion-franklin-family-storytime-tue-10-00",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -3210,6 +3242,38 @@
    "url": "https://events.columbuslibrary.org/event/17588333",
    "miles": 2.1,
    "neighborhood": "Franklinton & West Side",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "jr-opengym-wendy-s-gymnastics-tue-10-45am",
+   "source": "jackrabbit",
+   "provider": "Wendy's Gymnastics",
+   "name": "Open gym - Tues @ 10:45am",
+   "category": "Gymnastics",
+   "ages": "1 yr - 12 yrs",
+   "ageMin": 12,
+   "ageMax": 156,
+   "days": [
+    "Tue"
+   ],
+   "startTime": "10:45",
+   "endTime": "11:30",
+   "firstDate": "2027-01-05",
+   "lastDate": "2027-01-05",
+   "sessions": null,
+   "location": "Wendy's Gymnastics",
+   "address": "2460 Wood Ave, Columbus, OH 43221",
+   "lat": 40.009629846106,
+   "lon": -83.034094847396,
+   "price": "$15.00 tuition",
+   "status": "open",
+   "openings": 20,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22708526&loc=",
+   "miles": 5.3,
+   "neighborhood": "Upper Arlington",
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
@@ -3373,6 +3437,38 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
+   "id": "jr-opengym-wendy-s-gymnastics-thu-6-30pm",
+   "source": "jackrabbit",
+   "provider": "Wendy's Gymnastics",
+   "name": "Open gym - Thurs @ 6:30pm",
+   "category": "Gymnastics",
+   "ages": "1 yr - 12 yrs",
+   "ageMin": 12,
+   "ageMax": 156,
+   "days": [
+    "Thu"
+   ],
+   "startTime": "18:30",
+   "endTime": "19:15",
+   "firstDate": "2027-01-07",
+   "lastDate": "2027-01-07",
+   "sessions": null,
+   "location": "Wendy's Gymnastics",
+   "address": "2460 Wood Ave, Columbus, OH 43221",
+   "lat": 40.009629846106,
+   "lon": -83.034094847396,
+   "price": "$15.00 tuition",
+   "status": "open",
+   "openings": 20,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22708941&loc=",
+   "miles": 5.3,
+   "neighborhood": "Upper Arlington",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
    "id": "lib-parsons-pajama-storytime-thu-18-30",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -3403,6 +3499,38 @@
    "miles": 0.5,
    "neighborhood": "German Village & Merion Village",
    "firstSeen": "2026-12-18 04:47:16"
+  },
+  {
+   "id": "jr-opengym-wendy-s-gymnastics-fri-11-30am",
+   "source": "jackrabbit",
+   "provider": "Wendy's Gymnastics",
+   "name": "Open gym - Fri @ 11:30am",
+   "category": "Gymnastics",
+   "ages": "1 yr - 12 yrs",
+   "ageMin": 12,
+   "ageMax": 156,
+   "days": [
+    "Fri"
+   ],
+   "startTime": "11:30",
+   "endTime": "12:15",
+   "firstDate": "2027-01-08",
+   "lastDate": "2027-01-08",
+   "sessions": null,
+   "location": "Wendy's Gymnastics",
+   "address": "2460 Wood Ave, Columbus, OH 43221",
+   "lat": 40.009629846106,
+   "lon": -83.034094847396,
+   "price": "$15.00 tuition",
+   "status": "open",
+   "openings": 20,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22708946&loc=",
+   "miles": 5.3,
+   "neighborhood": "Upper Arlington",
+   "firstSeen": "2026-10-30 23:09:05"
   },
   {
    "id": "rec-9198",
@@ -5428,12 +5556,12 @@
    "endTime": "14:00",
    "firstDate": "2027-01-12",
    "lastDate": "2027-03-09",
-   "sessions": 7,
+   "sessions": 8,
    "location": "Lazelle Woods Park",
    "address": "8140 Sancus Blvd., Westerville, OH 43081",
    "lat": 40.1318,
    "lon": -82.9879,
-   "price": "$56.00 resident, $67.00 non-resident",
+   "price": "$64.00 resident, $77.00 non-resident",
    "status": "upcoming",
    "openings": 2,
    "opensAt": "2027-01-05 12:30:00",
@@ -5654,12 +5782,12 @@
    "endTime": "15:15",
    "firstDate": "2027-01-12",
    "lastDate": "2027-03-09",
-   "sessions": 7,
+   "sessions": 8,
    "location": "Lazelle Woods Park",
    "address": "8140 Sancus Blvd., Westerville, OH 43081",
    "lat": 40.1318,
    "lon": -82.9879,
-   "price": "$56.00 resident, $67.00 non-resident",
+   "price": "$64.00 resident, $77.00 non-resident",
    "status": "upcoming",
    "openings": 4,
    "opensAt": "2027-01-05 12:30:00",
@@ -8507,12 +8635,12 @@
    "endTime": "14:00",
    "firstDate": "2027-01-14",
    "lastDate": "2027-03-11",
-   "sessions": 7,
+   "sessions": 8,
    "location": "Lazelle Woods Park",
    "address": "8140 Sancus Blvd., Westerville, OH 43081",
    "lat": 40.1318,
    "lon": -82.9879,
-   "price": "$56.00 resident, $67.00 non-resident",
+   "price": "$64.00 resident, $77.00 non-resident",
    "status": "upcoming",
    "openings": 2,
    "opensAt": "2027-01-05 12:30:00",
@@ -15469,7 +15597,7 @@
    "lon": -82.936383241775,
    "miles": 3.1,
    "neighborhood": "Bexley",
-   "changedAt": "2026-12-11 00:56:56",
+   "changedAt": "2026-12-18 12:44:39",
    "watchOk": true
   },
   {
@@ -15509,7 +15637,7 @@
    "lon": -83.010396128133,
    "miles": 4.3,
    "neighborhood": "Short North & Campus",
-   "changedAt": "2026-12-11 18:40:50",
+   "changedAt": "2026-12-18 12:44:39",
    "watchOk": true
   },
   {
@@ -15627,7 +15755,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-18 04:47:16",
+   "changedAt": "2026-12-18 12:44:39",
    "watchOk": true
   },
   {
@@ -15682,7 +15810,7 @@
    "verified": "2026-10-31",
    "miles": null,
    "neighborhood": "Other locations",
-   "changedAt": "2026-12-11 18:40:50",
+   "changedAt": "2026-12-18 12:44:39",
    "watchOk": true
   },
   {
@@ -15785,7 +15913,7 @@
    "lon": -82.936383241775,
    "miles": 3.1,
    "neighborhood": "Bexley",
-   "changedAt": "2026-12-11 00:56:56",
+   "changedAt": "2026-12-18 12:44:39",
    "watchOk": true
   }
  ]
