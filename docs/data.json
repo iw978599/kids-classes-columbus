@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-18 17:07:39",
+ "checkedAt": "2026-12-19 00:24:02",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 354,
-   "lastSuccess": "2026-12-18 17:07:39"
+   "lastSuccess": "2026-12-19 00:24:02"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-18 17:07:39"
+   "lastSuccess": "2026-12-19 00:24:02"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-18 17:07:39"
+   "lastSuccess": "2026-12-19 00:24:02"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-18 17:07:39"
+   "lastSuccess": "2026-12-19 00:24:02"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 71,
-   "lastSuccess": "2026-12-18 17:07:39"
+   "lastSuccess": "2026-12-19 00:24:02"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 19,
-   "lastSuccess": "2026-12-18 17:07:39"
+   "lastSuccess": "2026-12-19 00:24:02"
   }
  },
  "items": [
@@ -2139,38 +2139,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "lib-main-library-family-storytime-arctic-animals-fri-10-30",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Family Storytime: Arctic Animals",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Fri"
-   ],
-   "startTime": "10:30",
-   "endTime": "11:00",
-   "firstDate": "2026-12-18",
-   "lastDate": "2026-12-18",
-   "sessions": null,
-   "location": "Main Library branch",
-   "address": "96 S Grant Ave, Columbus, OH 43215",
-   "lat": 39.961199462733,
-   "lon": -82.990580352092,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/17562174",
-   "miles": 1.5,
-   "neighborhood": "Downtown & Near East",
-   "firstSeen": "2026-11-28 02:57:56"
-  },
-  {
    "id": "lib-main-library-family-storytime-arctic-animals-sat-11-00",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -2327,7 +2295,7 @@
    "lon": -83.048891,
    "price": "Free",
    "status": "open",
-   "openings": 9,
+   "openings": 8,
    "opensAt": "2026-10-27 12:30:00",
    "closesAt": null,
    "notes": [],
@@ -2397,7 +2365,7 @@
    "lon": null,
    "price": "Free",
    "status": "open",
-   "openings": 3,
+   "openings": 4,
    "opensAt": "2026-11-07 12:30:00",
    "closesAt": null,
    "notes": [],
@@ -3437,6 +3405,38 @@
    "firstSeen": "2026-12-18 04:47:16"
   },
   {
+   "id": "lib-main-library-family-storytime-fri-10-30",
+   "source": "library",
+   "provider": "Columbus Metropolitan Library",
+   "name": "Family Storytime",
+   "category": "Story time",
+   "ages": "Preschool and family",
+   "ageMin": 0,
+   "ageMax": null,
+   "days": [
+    "Fri"
+   ],
+   "startTime": "10:30",
+   "endTime": "11:00",
+   "firstDate": "2027-01-08",
+   "lastDate": "2027-01-08",
+   "sessions": null,
+   "location": "Main Library branch",
+   "address": "96 S Grant Ave, Columbus, OH 43215",
+   "lat": 39.961199462733,
+   "lon": -82.990580352092,
+   "price": "Free",
+   "status": "drop-in",
+   "openings": null,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://events.columbuslibrary.org/event/17546983",
+   "miles": 1.5,
+   "neighborhood": "Downtown & Near East",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
    "id": "jr-opengym-wendy-s-gymnastics-fri-11-30am",
    "source": "jackrabbit",
    "provider": "Wendy's Gymnastics",
@@ -3586,7 +3586,7 @@
    "lat": 39.961735828754,
    "lon": -82.985316625099,
    "price": "$50.00 resident, $60.00 non-resident",
-   "status": "upcoming",
+   "status": "open",
    "openings": 8,
    "opensAt": "2026-12-19 00:00:00",
    "closesAt": null,
@@ -12455,7 +12455,7 @@
    "lon": -83.0164315,
    "price": "Free",
    "status": "contact",
-   "openings": 6,
+   "openings": 5,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -15651,7 +15651,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-17 19:43:34",
+   "changedAt": "2026-12-19 00:24:02",
    "watchOk": true
   },
   {
@@ -15691,7 +15691,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-18 17:07:39",
+   "changedAt": "2026-12-19 00:24:02",
    "watchOk": true
   },
   {
