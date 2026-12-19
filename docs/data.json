@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19 07:25:33",
+ "checkedAt": "2026-12-19 14:08:47",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 354,
-   "lastSuccess": "2026-12-19 07:25:33"
+   "lastSuccess": "2026-12-19 14:08:47"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-19 07:25:33"
+   "lastSuccess": "2026-12-19 14:08:47"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-19 07:25:33"
+   "lastSuccess": "2026-12-19 14:08:47"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-19 07:25:33"
+   "lastSuccess": "2026-12-19 14:08:47"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 71,
-   "lastSuccess": "2026-12-19 07:25:33"
+   "lastSuccess": "2026-12-19 14:08:47"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 19,
-   "lastSuccess": "2026-12-19 07:25:33"
+   "lastSuccess": "2026-12-19 14:08:47"
   }
  },
  "items": [
@@ -2330,7 +2330,7 @@
    "lon": -83.0664297,
    "price": "Free",
    "status": "open",
-   "openings": 9,
+   "openings": 6,
    "opensAt": "2026-11-24 12:30:00",
    "closesAt": null,
    "notes": [],
@@ -15691,7 +15691,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-19 07:25:33",
+   "changedAt": "2026-12-19 14:08:47",
    "watchOk": true
   },
   {
