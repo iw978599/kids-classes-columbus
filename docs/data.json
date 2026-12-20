@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19 18:54:49",
+ "checkedAt": "2026-12-20 00:14:25",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -23,38 +23,38 @@
   "rec": {
    "label": "Columbus Rec & Parks",
    "ok": true,
-   "count": 354,
-   "lastSuccess": "2026-12-19 18:54:49"
+   "count": 353,
+   "lastSuccess": "2026-12-20 00:14:25"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-19 18:54:49"
+   "lastSuccess": "2026-12-20 00:14:25"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-19 18:54:49"
+   "lastSuccess": "2026-12-20 00:14:25"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-19 18:54:49"
+   "lastSuccess": "2026-12-20 00:14:25"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 71,
-   "lastSuccess": "2026-12-19 18:54:49"
+   "lastSuccess": "2026-12-20 00:14:25"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 19,
-   "lastSuccess": "2026-12-19 18:54:49"
+   "lastSuccess": "2026-12-20 00:14:25"
   }
  },
  "items": [
@@ -2139,38 +2139,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "lib-main-library-family-storytime-arctic-animals-sat-11-00",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Family Storytime: Arctic Animals",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "11:00",
-   "endTime": "11:30",
-   "firstDate": "2026-12-19",
-   "lastDate": "2026-12-19",
-   "sessions": null,
-   "location": "Main Library branch",
-   "address": "96 S Grant Ave, Columbus, OH 43215",
-   "lat": 39.961199462733,
-   "lon": -82.990580352092,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/17562175",
-   "miles": 1.5,
-   "neighborhood": "Downtown & Near East",
-   "firstSeen": "2026-11-29 02:38:24"
-  },
-  {
    "id": "lib-main-library-family-storytime-arctic-animals-sun-13-30",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -2201,41 +2169,6 @@
    "miles": 1.5,
    "neighborhood": "Downtown & Near East",
    "firstSeen": "2026-11-30 08:54:54"
-  },
-  {
-   "id": "rec-9393",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "Coach Reggie DAS Winter Break Camp- DEC 21 WEEK",
-   "category": "Camps",
-   "ages": "Age at least 5 yrs but less than 15 yrs",
-   "ageMin": 60,
-   "ageMax": 180,
-   "days": [
-    "Mon",
-    "Tue",
-    "Wed",
-    "Thu"
-   ],
-   "startTime": "08:30",
-   "endTime": "16:30",
-   "firstDate": "2026-12-21",
-   "lastDate": "2026-12-24",
-   "sessions": 4,
-   "location": "Carriage Place Park",
-   "address": "4900 Sawmill Road, Columbus, OH 43235",
-   "lat": 40.069,
-   "lon": -83.0911,
-   "price": "$136.00 resident, $163.00 non-resident",
-   "status": "open",
-   "openings": 8,
-   "opensAt": "2026-11-24 12:30:00",
-   "closesAt": "2026-12-20 00:00:00",
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9393?onlineSiteId=0&from_original_cui=true",
-   "miles": 10.3,
-   "neighborhood": "Northwest & Dublin",
-   "firstSeen": "2026-10-30 23:09:05"
   },
   {
    "id": "rec-10111",
@@ -2907,7 +2840,7 @@
    "startTime": "11:00",
    "endTime": "11:30",
    "firstDate": "2027-01-02",
-   "lastDate": "2027-01-02",
+   "lastDate": "2027-01-09",
    "sessions": null,
    "location": "Main Library branch",
    "address": "96 S Grant Ave, Columbus, OH 43215",
@@ -3562,6 +3495,38 @@
    "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/8528?onlineSiteId=0&from_original_cui=true",
    "miles": 5,
    "neighborhood": "Short North & Campus",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "lib-south-high-kids-create-sat-14-00",
+   "source": "library",
+   "provider": "Columbus Metropolitan Library",
+   "name": "Kids Create",
+   "category": "Story time",
+   "ages": "Preschool and family",
+   "ageMin": 0,
+   "ageMax": null,
+   "days": [
+    "Sat"
+   ],
+   "startTime": "14:00",
+   "endTime": "15:00",
+   "firstDate": "2027-01-09",
+   "lastDate": "2027-01-09",
+   "sessions": null,
+   "location": "South High branch",
+   "address": "3540 S High St, Columbus, OH 43207",
+   "lat": 39.889174528675,
+   "lon": -82.997669422075,
+   "price": "Free",
+   "status": "drop-in",
+   "openings": null,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://events.columbuslibrary.org/event/17397397",
+   "miles": 3.5,
+   "neighborhood": "South Side",
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
@@ -15651,7 +15616,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-19 18:54:49",
+   "changedAt": "2026-12-20 00:14:25",
    "watchOk": true
   },
   {
@@ -15691,7 +15656,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-19 18:54:49",
+   "changedAt": "2026-12-20 00:14:25",
    "watchOk": true
   },
   {
@@ -15807,7 +15772,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-18 17:07:39",
+   "changedAt": "2026-12-20 00:14:25",
    "watchOk": true
   },
   {
