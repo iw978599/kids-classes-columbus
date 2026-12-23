@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-22 14:26:07",
+ "checkedAt": "2026-12-22 20:27:28",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 342,
-   "lastSuccess": "2026-12-22 14:26:07"
+   "lastSuccess": "2026-12-22 20:27:28"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-22 14:26:07"
+   "lastSuccess": "2026-12-22 20:27:28"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 40,
-   "lastSuccess": "2026-12-22 14:26:07"
+   "lastSuccess": "2026-12-22 20:27:28"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-22 14:26:07"
+   "lastSuccess": "2026-12-22 20:27:28"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
-   "count": 69,
-   "lastSuccess": "2026-12-22 14:26:07"
+   "count": 68,
+   "lastSuccess": "2026-12-22 20:27:28"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 18,
-   "lastSuccess": "2026-12-22 14:26:07"
+   "lastSuccess": "2026-12-22 20:27:28"
   }
  },
  "items": [
@@ -1947,38 +1947,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "jr-506905-22125184",
-   "source": "jackrabbit",
-   "provider": "Wendy's Gymnastics",
-   "name": "TUMBLE TOT 4&5 - Tues @ 6:45pm",
-   "category": "Gymnastics",
-   "ages": "3 yrs 10 mos - 5 yrs",
-   "ageMin": 46,
-   "ageMax": 72,
-   "days": [
-    "Tue"
-   ],
-   "startTime": "18:45",
-   "endTime": "19:25",
-   "firstDate": "2026-08-31",
-   "lastDate": "2027-05-28",
-   "sessions": null,
-   "location": "Wendy's Gymnastics",
-   "address": "2460 Wood Ave, Columbus, OH 43221",
-   "lat": 40.009629846106,
-   "lon": -83.034094847396,
-   "price": "$99.00 tuition",
-   "status": "anytime",
-   "openings": 1,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22125184&loc=",
-   "miles": 5.3,
-   "neighborhood": "Upper Arlington",
-   "firstSeen": "2026-12-16 00:59:35"
-  },
-  {
    "id": "jr-506905-22123065",
    "source": "jackrabbit",
    "provider": "Wendy's Gymnastics",
@@ -2260,7 +2228,7 @@
    "lon": -83.0911,
    "price": "$136.00 resident, $163.00 non-resident",
    "status": "open",
-   "openings": 5,
+   "openings": 6,
    "opensAt": "2026-11-24 12:30:00",
    "closesAt": "2026-12-27 00:00:00",
    "notes": [],
@@ -3156,7 +3124,7 @@
    "lon": -82.985316625099,
    "price": "$50.00 resident, $60.00 non-resident",
    "status": "open",
-   "openings": 7,
+   "openings": 6,
    "opensAt": "2026-12-19 00:00:00",
    "closesAt": null,
    "notes": [],
@@ -3471,8 +3439,8 @@
    "startTime": "16:00",
    "endTime": "17:00",
    "firstDate": "2027-01-11",
-   "lastDate": "2027-03-10",
-   "sessions": 16,
+   "lastDate": "2027-02-22",
+   "sessions": 11,
    "location": "Scioto Southland Park",
    "address": "3901 Parsons Avenue, Columbus, OH 43207",
    "lat": 39.8830173,
@@ -15580,7 +15548,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-22 14:26:07",
+   "changedAt": "2026-12-22 20:27:28",
    "watchOk": true
   },
   {
