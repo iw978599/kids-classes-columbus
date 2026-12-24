@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-23 20:31:37",
+ "checkedAt": "2026-12-24 05:35:18",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 547,
-   "lastSuccess": "2026-12-23 20:31:37"
+   "lastSuccess": "2026-12-24 05:35:18"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-23 20:31:37"
+   "lastSuccess": "2026-12-24 05:35:18"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
-   "count": 40,
-   "lastSuccess": "2026-12-23 20:31:37"
+   "count": 41,
+   "lastSuccess": "2026-12-24 05:35:18"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-23 20:31:37"
+   "lastSuccess": "2026-12-24 05:35:18"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 68,
-   "lastSuccess": "2026-12-23 20:31:37"
+   "lastSuccess": "2026-12-24 05:35:18"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
-   "count": 18,
-   "lastSuccess": "2026-12-23 20:31:37"
+   "count": 17,
+   "lastSuccess": "2026-12-24 05:35:18"
   }
  },
  "items": [
@@ -2043,38 +2043,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "lib-main-library-family-storytime-sweet-treats-wed-10-30",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Family Storytime: Sweet Treats",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Wed"
-   ],
-   "startTime": "10:30",
-   "endTime": "11:00",
-   "firstDate": "2026-12-23",
-   "lastDate": "2026-12-23",
-   "sessions": null,
-   "location": "Main Library branch",
-   "address": "96 S Grant Ave, Columbus, OH 43215",
-   "lat": 39.961199462733,
-   "lon": -82.990580352092,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/17562274",
-   "miles": 1.5,
-   "neighborhood": "Downtown & Near East",
-   "firstSeen": "2026-12-03 23:29:34"
-  },
-  {
    "id": "lib-main-library-family-storytime-sweet-treats-sat-11-00",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -2204,6 +2172,38 @@
    "miles": 3.3,
    "neighborhood": "Bexley",
    "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "bex-148919",
+   "source": "bexley",
+   "provider": "Bexley Recreation & Parks",
+   "name": "The Sweet Escape WI/SP 27",
+   "category": "Other",
+   "ages": "3y - 5y",
+   "ageMin": 36,
+   "ageMax": 72,
+   "days": [
+    "Mon"
+   ],
+   "startTime": "08:30",
+   "endTime": "11:30",
+   "firstDate": "2026-12-28",
+   "lastDate": "2026-12-30",
+   "sessions": null,
+   "location": "Jeffrey Mansion Preschool",
+   "address": "2099 Clifton Ave, Columbus, OH 43209",
+   "lat": 39.971273206992,
+   "lon": -82.94580502906,
+   "price": "$115.00 Res, $115.00 Non-Res",
+   "status": "open",
+   "openings": null,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://bexleyoh.myrec.com/info/activities/program_details.aspx?ProgramID=31413",
+   "miles": 3.3,
+   "neighborhood": "Bexley",
+   "firstSeen": "2026-12-24 05:35:18"
   },
   {
    "id": "lib-south-high-family-storytime-tue-10-30",
@@ -2990,7 +2990,7 @@
    "startTime": "10:30",
    "endTime": "11:00",
    "firstDate": "2027-01-06",
-   "lastDate": "2027-01-06",
+   "lastDate": "2027-01-13",
    "sessions": null,
    "location": "Main Library branch",
    "address": "96 S Grant Ave, Columbus, OH 43215",
@@ -3022,7 +3022,7 @@
    "startTime": "16:30",
    "endTime": "17:30",
    "firstDate": "2027-01-06",
-   "lastDate": "2027-01-06",
+   "lastDate": "2027-01-13",
    "sessions": null,
    "location": "Marion-Franklin branch",
    "address": "2740 Lockbourne Rd, Columbus, OH 43207",
@@ -22218,7 +22218,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-23 20:31:37",
+   "changedAt": "2026-12-24 05:35:18",
    "watchOk": true
   },
   {
