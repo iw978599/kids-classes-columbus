@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26 05:13:42",
+ "checkedAt": "2026-12-26 12:43:08",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 549,
-   "lastSuccess": "2026-12-26 05:13:42"
+   "lastSuccess": "2026-12-26 12:43:08"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-26 05:13:42"
+   "lastSuccess": "2026-12-26 12:43:08"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-26 05:13:42"
+   "lastSuccess": "2026-12-26 12:43:08"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-26 05:13:42"
+   "lastSuccess": "2026-12-26 12:43:08"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 68,
-   "lastSuccess": "2026-12-26 05:13:42"
+   "lastSuccess": "2026-12-26 12:43:08"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 17,
-   "lastSuccess": "2026-12-26 05:13:42"
+   "lastSuccess": "2026-12-26 12:43:08"
   }
  },
  "items": [
@@ -913,7 +913,7 @@
    "lon": -83.034094847396,
    "price": "$99.00 tuition",
    "status": "anytime",
-   "openings": 3,
+   "openings": 2,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -22282,7 +22282,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-25 20:16:40",
+   "changedAt": "2026-12-26 12:43:08",
    "watchOk": true
   },
   {
