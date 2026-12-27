@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-27 08:31:37",
+ "checkedAt": "2026-12-27 14:51:26",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 548,
-   "lastSuccess": "2026-12-27 08:31:37"
+   "lastSuccess": "2026-12-27 14:51:26"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-27 08:31:37"
+   "lastSuccess": "2026-12-27 14:51:26"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-27 08:31:37"
+   "lastSuccess": "2026-12-27 14:51:26"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-27 08:31:37"
+   "lastSuccess": "2026-12-27 14:51:26"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 68,
-   "lastSuccess": "2026-12-27 08:31:37"
+   "lastSuccess": "2026-12-27 14:51:26"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 16,
-   "lastSuccess": "2026-12-27 08:31:37"
+   "lastSuccess": "2026-12-27 14:51:26"
   }
  },
  "items": [
@@ -2107,38 +2107,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "bex-148919",
-   "source": "bexley",
-   "provider": "Bexley Recreation & Parks",
-   "name": "The Sweet Escape WI/SP 27",
-   "category": "Other",
-   "ages": "3y - 5y",
-   "ageMin": 36,
-   "ageMax": 72,
-   "days": [
-    "Mon"
-   ],
-   "startTime": "08:30",
-   "endTime": "11:30",
-   "firstDate": "2026-12-28",
-   "lastDate": "2026-12-30",
-   "sessions": null,
-   "location": "Jeffrey Mansion Preschool",
-   "address": "2099 Clifton Ave, Columbus, OH 43209",
-   "lat": 39.971273206992,
-   "lon": -82.94580502906,
-   "price": "$115.00 Res, $115.00 Non-Res",
-   "status": "open",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://bexleyoh.myrec.com/info/activities/program_details.aspx?ProgramID=31413",
-   "miles": 3.3,
-   "neighborhood": "Bexley",
-   "firstSeen": "2026-12-24 05:35:18"
-  },
-  {
    "id": "lib-south-high-family-storytime-tue-10-30",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -2257,7 +2225,7 @@
    "lon": -83.097336833861,
    "price": "$50.00 resident, $60.00 non-resident",
    "status": "open",
-   "openings": 13,
+   "openings": 12,
    "opensAt": "2026-11-16 12:00:00",
    "closesAt": null,
    "notes": [],
@@ -22077,7 +22045,7 @@
    "lon": -82.992757280867,
    "miles": 2,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-20 19:27:26",
+   "changedAt": "2026-12-27 14:51:26",
    "watchOk": true
   },
   {
@@ -22215,7 +22183,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-27 08:31:37",
+   "changedAt": "2026-12-27 14:51:26",
    "watchOk": true
   },
   {
