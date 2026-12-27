@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26 16:58:47",
+ "checkedAt": "2026-12-27 00:56:12",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -23,38 +23,38 @@
   "rec": {
    "label": "Columbus Rec & Parks",
    "ok": true,
-   "count": 549,
-   "lastSuccess": "2026-12-26 16:58:47"
+   "count": 548,
+   "lastSuccess": "2026-12-27 00:56:12"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-26 16:58:47"
+   "lastSuccess": "2026-12-27 00:56:12"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 41,
-   "lastSuccess": "2026-12-26 16:58:47"
+   "lastSuccess": "2026-12-27 00:56:12"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-26 16:58:47"
+   "lastSuccess": "2026-12-27 00:56:12"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 68,
-   "lastSuccess": "2026-12-26 16:58:47"
+   "lastSuccess": "2026-12-27 00:56:12"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
-   "count": 17,
-   "lastSuccess": "2026-12-26 16:58:47"
+   "count": 16,
+   "lastSuccess": "2026-12-27 00:56:12"
   }
  },
  "items": [
@@ -2043,38 +2043,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "lib-main-library-family-storytime-sweet-treats-sat-11-00",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Family Storytime: Sweet Treats",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "11:00",
-   "endTime": "11:30",
-   "firstDate": "2026-12-26",
-   "lastDate": "2026-12-26",
-   "sessions": null,
-   "location": "Main Library branch",
-   "address": "96 S Grant Ave, Columbus, OH 43215",
-   "lat": 39.961199462733,
-   "lon": -82.990580352092,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/17562275",
-   "miles": 1.5,
-   "neighborhood": "Downtown & Near East",
-   "firstSeen": "2026-12-06 02:44:51"
-  },
-  {
    "id": "lib-main-library-family-storytime-sweet-treats-sun-13-30",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -2105,41 +2073,6 @@
    "miles": 1.5,
    "neighborhood": "Downtown & Near East",
    "firstSeen": "2026-12-07 08:43:11"
-  },
-  {
-   "id": "rec-9394",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "Coach Reggie DAS Winter Break Camp- DEC 28 WEEK",
-   "category": "Camps",
-   "ages": "Age at least 5 yrs but less than 15 yrs",
-   "ageMin": 60,
-   "ageMax": 180,
-   "days": [
-    "Mon",
-    "Tue",
-    "Wed",
-    "Thu"
-   ],
-   "startTime": "08:30",
-   "endTime": "16:30",
-   "firstDate": "2026-12-28",
-   "lastDate": "2026-12-31",
-   "sessions": 4,
-   "location": "Carriage Place Park",
-   "address": "4900 Sawmill Road, Columbus, OH 43235",
-   "lat": 40.069,
-   "lon": -83.0911,
-   "price": "$136.00 resident, $163.00 non-resident",
-   "status": "open",
-   "openings": 6,
-   "opensAt": "2026-11-24 12:30:00",
-   "closesAt": "2026-12-27 00:00:00",
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9394?onlineSiteId=0&from_original_cui=true",
-   "miles": 10.3,
-   "neighborhood": "Northwest & Dublin",
-   "firstSeen": "2026-10-30 23:09:05"
   },
   {
    "id": "bex-148456",
@@ -2380,7 +2313,7 @@
    "startTime": "11:00",
    "endTime": "11:30",
    "firstDate": "2027-01-02",
-   "lastDate": "2027-01-09",
+   "lastDate": "2027-01-16",
    "sessions": null,
    "location": "Main Library branch",
    "address": "96 S Grant Ave, Columbus, OH 43215",
@@ -3854,7 +3787,7 @@
    "startTime": "14:00",
    "endTime": "15:00",
    "firstDate": "2027-01-09",
-   "lastDate": "2027-01-09",
+   "lastDate": "2027-01-16",
    "sessions": null,
    "location": "South High branch",
    "address": "3540 S High St, Columbus, OH 43207",
@@ -22202,7 +22135,7 @@
    "lon": -83.112805247906,
    "miles": 15.9,
    "neighborhood": "Powell",
-   "changedAt": "2026-12-26 05:13:42",
+   "changedAt": "2026-12-27 00:56:12",
    "watchOk": true
   },
   {
@@ -22242,7 +22175,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-25 20:16:40",
+   "changedAt": "2026-12-27 00:56:12",
    "watchOk": true
   },
   {
@@ -22282,7 +22215,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-26 16:58:47",
+   "changedAt": "2026-12-27 00:56:12",
    "watchOk": true
   },
   {
@@ -22356,7 +22289,7 @@
    "verified": "2026-10-31",
    "miles": null,
    "neighborhood": "Other locations",
-   "changedAt": "2026-12-16 19:16:21",
+   "changedAt": "2026-12-27 00:56:12",
    "watchOk": true
   },
   {
@@ -22398,7 +22331,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-25 20:16:40",
+   "changedAt": "2026-12-27 00:56:12",
    "watchOk": true
   },
   {
