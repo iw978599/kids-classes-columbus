@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-28 06:45:51",
+ "checkedAt": "2026-12-28 17:37:22",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -23,38 +23,38 @@
   "rec": {
    "label": "Columbus Rec & Parks",
    "ok": true,
-   "count": 548,
-   "lastSuccess": "2026-12-28 06:45:51"
+   "count": 547,
+   "lastSuccess": "2026-12-28 17:37:22"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-28 06:45:51"
+   "lastSuccess": "2026-12-28 17:37:22"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 39,
-   "lastSuccess": "2026-12-28 06:45:51"
+   "lastSuccess": "2026-12-28 17:37:22"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-28 06:45:51"
+   "lastSuccess": "2026-12-28 17:37:22"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
-   "count": 66,
-   "lastSuccess": "2026-12-28 06:45:51"
+   "count": 68,
+   "lastSuccess": "2026-12-28 17:37:22"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 15,
-   "lastSuccess": "2026-12-28 06:45:51"
+   "lastSuccess": "2026-12-28 17:37:22"
   }
  },
  "items": [
@@ -625,7 +625,7 @@
    "lon": -83.034094847396,
    "price": "$99.00 tuition",
    "status": "anytime",
-   "openings": 2,
+   "openings": 1,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -859,38 +859,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "jr-506905-22123255",
-   "source": "jackrabbit",
-   "provider": "Wendy's Gymnastics",
-   "name": "TUMBLE TOT 1&2 - Wed @ 5:15pm",
-   "category": "Gymnastics",
-   "ages": "10 mos - 2 yrs",
-   "ageMin": 10,
-   "ageMax": 36,
-   "days": [
-    "Wed"
-   ],
-   "startTime": "17:15",
-   "endTime": "17:55",
-   "firstDate": "2026-08-31",
-   "lastDate": "2027-05-28",
-   "sessions": null,
-   "location": "Wendy's Gymnastics",
-   "address": "2460 Wood Ave, Columbus, OH 43221",
-   "lat": 40.009629846106,
-   "lon": -83.034094847396,
-   "price": "$99.00 tuition",
-   "status": "anytime",
-   "openings": 2,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22123255&loc=",
-   "miles": 5.3,
-   "neighborhood": "Upper Arlington",
-   "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
    "id": "jr-506905-22123256",
    "source": "jackrabbit",
    "provider": "Wendy's Gymnastics",
@@ -977,7 +945,7 @@
    "lon": -83.034094847396,
    "price": "$99.00 tuition",
    "status": "anytime",
-   "openings": 6,
+   "openings": 7,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -1841,7 +1809,7 @@
    "lon": -83.034094847396,
    "price": "$99.00 tuition",
    "status": "anytime",
-   "openings": 1,
+   "openings": 2,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -2075,38 +2043,6 @@
    "firstSeen": "2026-12-22 14:26:07"
   },
   {
-   "id": "rec-9731",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "Winter Camp Dec. 29th - Snow Trails and Campfire Tales",
-   "category": "Camps",
-   "ages": "Age at least 6 yrs but less than 13 yrs",
-   "ageMin": 72,
-   "ageMax": 156,
-   "days": [
-    "Tue"
-   ],
-   "startTime": "09:00",
-   "endTime": "16:00",
-   "firstDate": "2026-12-29",
-   "lastDate": "2026-12-29",
-   "sessions": 1,
-   "location": "Ottawa Lodge, 3200 Indian Village Rd. Columbus, OH 43221",
-   "address": "Ottawa Lodge, 3200 Indian Village Rd. Columbus, OH 43221",
-   "lat": 40.019917190511,
-   "lon": -83.097336833861,
-   "price": "$50.00 resident, $60.00 non-resident",
-   "status": "open",
-   "openings": 12,
-   "opensAt": "2026-11-16 12:00:00",
-   "closesAt": null,
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9731?onlineSiteId=0&from_original_cui=true",
-   "miles": 7.8,
-   "neighborhood": "Other locations",
-   "firstSeen": "2026-11-10 12:06:48"
-  },
-  {
    "id": "rec-9732",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -2129,9 +2065,9 @@
    "lon": -83.097336833861,
    "price": "$50.00 resident, $60.00 non-resident",
    "status": "open",
-   "openings": 10,
+   "openings": 8,
    "opensAt": "2026-11-16 12:00:00",
-   "closesAt": null,
+   "closesAt": "2026-12-28 23:59:00",
    "notes": [],
    "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9732?onlineSiteId=0&from_original_cui=true",
    "miles": 7.8,
@@ -2355,7 +2291,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 19,
+   "openings": 18,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -3522,17 +3458,17 @@
    "provider": "Columbus Rec & Parks",
    "name": "Bold Girl Collective",
    "category": "Other",
-   "ages": "Age at least 5 yrs but less than 14 yrs",
+   "ages": "Age at least 5 yrs but less than 15 yrs",
    "ageMin": 60,
-   "ageMax": 168,
+   "ageMax": 180,
    "days": [
     "Sat"
    ],
    "startTime": "10:00",
    "endTime": "12:00",
    "firstDate": "2027-01-09",
-   "lastDate": "2027-03-13",
-   "sessions": 10,
+   "lastDate": "2027-02-27",
+   "sessions": 8,
    "location": "Linden Park",
    "address": "1350 Briarwood Ave, Columbus, OH 43211",
    "lat": 40.0177816,
@@ -12543,6 +12479,70 @@
    "firstSeen": "2026-12-01 21:53:41"
   },
   {
+   "id": "jr-opengym-wendy-s-gymnastics-mon-11-30am",
+   "source": "jackrabbit",
+   "provider": "Wendy's Gymnastics",
+   "name": "Open gym - Mon @ 11:30am",
+   "category": "Gymnastics",
+   "ages": "1 yr - 12 yrs",
+   "ageMin": 12,
+   "ageMax": 156,
+   "days": [
+    "Mon"
+   ],
+   "startTime": "11:30",
+   "endTime": "12:15",
+   "firstDate": "2027-01-18",
+   "lastDate": "2027-02-15",
+   "sessions": null,
+   "location": "Wendy's Gymnastics",
+   "address": "2460 Wood Ave, Columbus, OH 43221",
+   "lat": 40.009629846106,
+   "lon": -83.034094847396,
+   "price": "$15.00 tuition",
+   "status": "open",
+   "openings": 30,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22735031&loc=",
+   "miles": 5.3,
+   "neighborhood": "Upper Arlington",
+   "firstSeen": "2026-12-28 17:37:22"
+  },
+  {
+   "id": "jr-opengym-wendy-s-gymnastics-mon-3-00-pm",
+   "source": "jackrabbit",
+   "provider": "Wendy's Gymnastics",
+   "name": "Open gym - Mon @ 3:00 pm",
+   "category": "Gymnastics",
+   "ages": "1 yr - 12 yrs",
+   "ageMin": 12,
+   "ageMax": 156,
+   "days": [
+    "Mon"
+   ],
+   "startTime": "15:00",
+   "endTime": "15:45",
+   "firstDate": "2027-01-18",
+   "lastDate": "2027-01-18",
+   "sessions": null,
+   "location": "Wendy's Gymnastics",
+   "address": "2460 Wood Ave, Columbus, OH 43221",
+   "lat": 40.009629846106,
+   "lon": -83.034094847396,
+   "price": "$15.00 tuition",
+   "status": "open",
+   "openings": 30,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22735044&loc=",
+   "miles": 5.3,
+   "neighborhood": "Upper Arlington",
+   "firstSeen": "2026-12-28 17:37:22"
+  },
+  {
    "id": "rec-9255",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -13857,6 +13857,38 @@
    "miles": 7.2,
    "neighborhood": "Clintonville",
    "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "jr-opengym-wendy-s-gymnastics-mon-3-00pm",
+   "source": "jackrabbit",
+   "provider": "Wendy's Gymnastics",
+   "name": "Open gym - Mon @ 3:00pm",
+   "category": "Gymnastics",
+   "ages": "1 yr - 12 yrs",
+   "ageMin": 12,
+   "ageMax": 156,
+   "days": [
+    "Mon"
+   ],
+   "startTime": "15:00",
+   "endTime": "15:45",
+   "firstDate": "2027-02-15",
+   "lastDate": "2027-02-15",
+   "sessions": null,
+   "location": "Wendy's Gymnastics",
+   "address": "2460 Wood Ave, Columbus, OH 43221",
+   "lat": 40.009629846106,
+   "lon": -83.034094847396,
+   "price": "$15.00 tuition",
+   "status": "open",
+   "openings": 30,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22735041&loc=",
+   "miles": 5.3,
+   "neighborhood": "Upper Arlington",
+   "firstSeen": "2026-12-28 17:37:22"
   },
   {
    "id": "bex-148685",
@@ -22055,7 +22087,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-27 20:17:04",
+   "changedAt": "2026-12-28 17:37:22",
    "watchOk": true
   },
   {
