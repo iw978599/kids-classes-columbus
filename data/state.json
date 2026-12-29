@@ -3390,11 +3390,11 @@
   },
   "rec-10460": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10461": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10462": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3438,7 +3438,7 @@
   },
   "rec-10475": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10466": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3446,23 +3446,23 @@
   },
   "rec-10472": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10473": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10469": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10470": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10471": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10481": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3474,19 +3474,19 @@
   },
   "rec-10484": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10485": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10486": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10487": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10488": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3530,7 +3530,7 @@
   },
   "rec-10498": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10499": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3538,7 +3538,7 @@
   },
   "rec-10500": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10501": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3590,7 +3590,7 @@
   },
   "rec-10512": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10520": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3602,7 +3602,7 @@
   },
   "rec-10518": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10519": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3610,15 +3610,15 @@
   },
   "rec-10521": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10522": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10526": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10527": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3634,11 +3634,11 @@
   },
   "rec-10530": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10531": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10536": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3646,27 +3646,27 @@
   },
   "rec-10537": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10538": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10539": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10540": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10541": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10545": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10548": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -4281,8 +4281,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "666166442875cf9f",
-   "changedAt": "2026-12-29 12:21:39",
+   "hash": "335a5d06e970acd0",
+   "changedAt": "2026-12-29 18:45:02",
    "ok": true
   },
   "learn-sing-grow": {
