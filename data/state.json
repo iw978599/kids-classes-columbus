@@ -3522,7 +3522,7 @@
   },
   "rec-10496": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10497": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3622,7 +3622,7 @@
   },
   "rec-10527": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10528": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -4281,8 +4281,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "13537d6a0ef97087",
-   "changedAt": "2026-12-30 01:43:40",
+   "hash": "0e4658b73eb6ac23",
+   "changedAt": "2026-12-30 12:06:01",
    "ok": true
   },
   "learn-sing-grow": {
