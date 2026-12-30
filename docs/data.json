@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-29 18:45:02",
+ "checkedAt": "2026-12-30 01:43:40",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -23,38 +23,38 @@
   "rec": {
    "label": "Columbus Rec & Parks",
    "ok": true,
-   "count": 544,
-   "lastSuccess": "2026-12-29 18:45:02"
+   "count": 545,
+   "lastSuccess": "2026-12-30 01:43:40"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-29 18:45:02"
+   "lastSuccess": "2026-12-30 01:43:40"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 39,
-   "lastSuccess": "2026-12-29 18:45:02"
+   "lastSuccess": "2026-12-30 01:43:40"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-29 18:45:02"
+   "lastSuccess": "2026-12-30 01:43:40"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 65,
-   "lastSuccess": "2026-12-29 18:45:02"
+   "lastSuccess": "2026-12-30 01:43:40"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 15,
-   "lastSuccess": "2026-12-29 18:45:02"
+   "lastSuccess": "2026-12-30 01:43:40"
   }
  },
  "items": [
@@ -1851,70 +1851,6 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
-   "id": "lib-south-high-family-storytime-tue-10-30",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Family Storytime",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Tue"
-   ],
-   "startTime": "10:30",
-   "endTime": "11:00",
-   "firstDate": "2026-12-29",
-   "lastDate": "2027-01-12",
-   "sessions": null,
-   "location": "South High branch",
-   "address": "3540 S High St, Columbus, OH 43207",
-   "lat": 39.889174528675,
-   "lon": -82.997669422075,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/17975523",
-   "miles": 3.5,
-   "neighborhood": "South Side",
-   "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
-   "id": "lib-main-library-kids-create-tue-16-00",
-   "source": "library",
-   "provider": "Columbus Metropolitan Library",
-   "name": "Kids Create",
-   "category": "Story time",
-   "ages": "Preschool and family",
-   "ageMin": 0,
-   "ageMax": null,
-   "days": [
-    "Tue"
-   ],
-   "startTime": "16:00",
-   "endTime": "17:00",
-   "firstDate": "2026-12-29",
-   "lastDate": "2027-01-12",
-   "sessions": null,
-   "location": "Main Library branch",
-   "address": "96 S Grant Ave, Columbus, OH 43215",
-   "lat": 39.961199462733,
-   "lon": -82.990580352092,
-   "price": "Free",
-   "status": "drop-in",
-   "openings": null,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://events.columbuslibrary.org/event/17546729",
-   "miles": 1.5,
-   "neighborhood": "Downtown & Near East",
-   "firstSeen": "2026-10-30 23:09:05"
-  },
-  {
    "id": "lib-main-library-family-storytime-sat-11-00",
    "source": "library",
    "provider": "Columbus Metropolitan Library",
@@ -2097,7 +2033,7 @@
    "lon": -83.009523623896,
    "price": "$46.00 resident, $55.20 non-resident",
    "status": "open",
-   "openings": 2,
+   "openings": 1,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [
@@ -2187,7 +2123,7 @@
    "startTime": "10:00",
    "endTime": "10:30",
    "firstDate": "2027-01-05",
-   "lastDate": "2027-01-05",
+   "lastDate": "2027-01-19",
    "sessions": null,
    "location": "Marion-Franklin branch",
    "address": "2740 Lockbourne Rd, Columbus, OH 43207",
@@ -2201,6 +2137,38 @@
    "notes": [],
    "url": "https://events.columbuslibrary.org/event/17466963",
    "miles": 2.5,
+   "neighborhood": "South Side",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "lib-south-high-family-storytime-tue-10-30",
+   "source": "library",
+   "provider": "Columbus Metropolitan Library",
+   "name": "Family Storytime",
+   "category": "Story time",
+   "ages": "Preschool and family",
+   "ageMin": 0,
+   "ageMax": null,
+   "days": [
+    "Tue"
+   ],
+   "startTime": "10:30",
+   "endTime": "11:00",
+   "firstDate": "2027-01-05",
+   "lastDate": "2027-01-19",
+   "sessions": null,
+   "location": "South High branch",
+   "address": "3540 S High St, Columbus, OH 43207",
+   "lat": 39.889174528675,
+   "lon": -82.997669422075,
+   "price": "Free",
+   "status": "drop-in",
+   "openings": null,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://events.columbuslibrary.org/event/17396539",
+   "miles": 3.5,
    "neighborhood": "South Side",
    "firstSeen": "2026-10-30 23:09:05"
   },
@@ -2219,7 +2187,7 @@
    "startTime": "10:30",
    "endTime": "11:00",
    "firstDate": "2027-01-05",
-   "lastDate": "2027-01-12",
+   "lastDate": "2027-01-19",
    "sessions": null,
    "location": "Franklinton branch",
    "address": "1061 W Town St, Columbus, OH 43222",
@@ -2234,6 +2202,38 @@
    "url": "https://events.columbuslibrary.org/event/17588333",
    "miles": 2.1,
    "neighborhood": "Franklinton & West Side",
+   "firstSeen": "2026-10-30 23:09:05"
+  },
+  {
+   "id": "lib-main-library-kids-create-tue-16-00",
+   "source": "library",
+   "provider": "Columbus Metropolitan Library",
+   "name": "Kids Create",
+   "category": "Story time",
+   "ages": "Preschool and family",
+   "ageMin": 0,
+   "ageMax": null,
+   "days": [
+    "Tue"
+   ],
+   "startTime": "16:00",
+   "endTime": "17:00",
+   "firstDate": "2027-01-05",
+   "lastDate": "2027-01-19",
+   "sessions": null,
+   "location": "Main Library branch",
+   "address": "96 S Grant Ave, Columbus, OH 43215",
+   "lat": 39.961199462733,
+   "lon": -82.990580352092,
+   "price": "Free",
+   "status": "drop-in",
+   "openings": null,
+   "opensAt": null,
+   "closesAt": null,
+   "notes": [],
+   "url": "https://events.columbuslibrary.org/event/17546826",
+   "miles": 1.5,
+   "neighborhood": "Downtown & Near East",
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
@@ -3187,7 +3187,7 @@
    "lon": -83.009523623896,
    "price": "$53.00 resident, $63.60 non-resident",
    "status": "open",
-   "openings": 3,
+   "openings": 2,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -3485,38 +3485,6 @@
    "firstSeen": "2026-12-23 14:05:19"
   },
   {
-   "id": "rec-10536",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "Saturday 10:10a Swimming Lessons School Age Level 4 (6-12yr)",
-   "category": "Swim",
-   "ages": "Age at least 6 yrs but less than 13 yrs",
-   "ageMin": 72,
-   "ageMax": 156,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "10:10",
-   "endTime": "10:40",
-   "firstDate": "2027-01-09",
-   "lastDate": "2027-02-27",
-   "sessions": 8,
-   "location": "Columbus Aquatics Center",
-   "address": "1160 Hunter Ave, 43201",
-   "lat": 39.985640363957,
-   "lon": -83.009523623896,
-   "price": "$53.00 resident, $63.60 non-resident",
-   "status": "open",
-   "openings": 1,
-   "opensAt": "2026-12-29 12:30:00",
-   "closesAt": "2027-01-17 00:00:00",
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/10536?onlineSiteId=0&from_original_cui=true",
-   "miles": 3.2,
-   "neighborhood": "Short North & Campus",
-   "firstSeen": "2026-12-23 14:05:19"
-  },
-  {
    "id": "rec-10508",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -3635,7 +3603,7 @@
    "lon": -83.009523623896,
    "price": "$53.00 resident, $63.60 non-resident",
    "status": "open",
-   "openings": 5,
+   "openings": 4,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -3901,38 +3869,6 @@
    "firstSeen": "2026-12-23 14:05:19"
   },
   {
-   "id": "rec-10488",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "Saturdays 9:35am Swimming Lessons PreK Level 2 (3-5yrs)",
-   "category": "Swim",
-   "ages": "Age at least 3 yrs but less than 6 yrs",
-   "ageMin": 36,
-   "ageMax": 72,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "09:35",
-   "endTime": "10:05",
-   "firstDate": "2027-01-09",
-   "lastDate": "2027-02-27",
-   "sessions": 8,
-   "location": "Columbus Aquatics Center",
-   "address": "1160 Hunter Ave, 43201",
-   "lat": 39.985640363957,
-   "lon": -83.009523623896,
-   "price": "$53.00 resident, $63.60 non-resident",
-   "status": "open",
-   "openings": 1,
-   "opensAt": "2026-12-29 12:30:00",
-   "closesAt": "2027-01-17 00:00:00",
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/10488?onlineSiteId=0&from_original_cui=true",
-   "miles": 3.2,
-   "neighborhood": "Short North & Campus",
-   "firstSeen": "2026-12-23 14:05:19"
-  },
-  {
    "id": "rec-10511",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -3955,7 +3891,7 @@
    "lon": -83.009523623896,
    "price": "$53.00 resident, $63.60 non-resident",
    "status": "open",
-   "openings": 3,
+   "openings": 2,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -9596,6 +9532,38 @@
    "miles": 7.2,
    "neighborhood": "Clintonville",
    "firstSeen": "2026-11-10 18:28:12"
+  },
+  {
+   "id": "rec-10126",
+   "source": "rec",
+   "provider": "Columbus Rec & Parks",
+   "name": "Plaster Masters - Arts and Crafts",
+   "category": "Arts",
+   "ages": "Age at least 6 yrs but less than 13 yrs",
+   "ageMin": 72,
+   "ageMax": 156,
+   "days": [
+    "Thu"
+   ],
+   "startTime": "17:30",
+   "endTime": "18:30",
+   "firstDate": "2027-01-14",
+   "lastDate": "2027-03-11",
+   "sessions": 9,
+   "location": "Cooke Park",
+   "address": "3911 Dresden St, Columbus, OH 43224",
+   "lat": 40.0470502,
+   "lon": -82.9719977,
+   "price": "Free",
+   "status": "upcoming",
+   "openings": 10,
+   "opensAt": "2027-01-05 12:30:00",
+   "closesAt": null,
+   "notes": [],
+   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/10126?onlineSiteId=0&from_original_cui=true",
+   "miles": 7.5,
+   "neighborhood": "Other locations",
+   "firstSeen": "2026-12-05 02:57:57"
   },
   {
    "id": "rec-9189",
@@ -20991,7 +20959,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-27 00:56:12",
+   "changedAt": "2026-12-30 01:43:40",
    "watchOk": true
   },
   {
@@ -21031,7 +20999,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-29 18:45:02",
+   "changedAt": "2026-12-30 01:43:40",
    "watchOk": true
   },
   {
@@ -21147,7 +21115,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-27 00:56:12",
+   "changedAt": "2026-12-30 01:43:40",
    "watchOk": true
   },
   {
