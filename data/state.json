@@ -3534,7 +3534,7 @@
   },
   "rec-10499": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10500": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -3570,7 +3570,7 @@
   },
   "rec-10507": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10508": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -4231,6 +4231,34 @@
   "jr-opengym-wendy-s-gymnastics-mon-3-00pm": {
    "firstSeen": "2026-12-28 17:37:22",
    "full": false
+  },
+  "rec-9084": {
+   "firstSeen": "2026-12-30 18:43:20",
+   "full": false
+  },
+  "rec-9052": {
+   "firstSeen": "2026-12-30 18:43:20",
+   "full": false
+  },
+  "rec-9053": {
+   "firstSeen": "2026-12-30 18:43:20",
+   "full": false
+  },
+  "rec-9068": {
+   "firstSeen": "2026-12-30 18:43:20",
+   "full": false
+  },
+  "rec-9078": {
+   "firstSeen": "2026-12-30 18:43:20",
+   "full": false
+  },
+  "rec-9056": {
+   "firstSeen": "2026-12-30 18:43:20",
+   "full": false
+  },
+  "rec-9058": {
+   "firstSeen": "2026-12-30 18:43:20",
+   "full": false
   }
  },
  "watch": {
@@ -4281,8 +4309,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "0e4658b73eb6ac23",
-   "changedAt": "2026-12-30 12:06:01",
+   "hash": "ebb5bc409e920da9",
+   "changedAt": "2026-12-30 18:43:20",
    "ok": true
   },
   "learn-sing-grow": {

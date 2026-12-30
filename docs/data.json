@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-30 12:06:01",
+ "checkedAt": "2026-12-30 18:43:20",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -23,38 +23,38 @@
   "rec": {
    "label": "Columbus Rec & Parks",
    "ok": true,
-   "count": 545,
-   "lastSuccess": "2026-12-30 12:06:01"
+   "count": 551,
+   "lastSuccess": "2026-12-30 18:43:20"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-30 12:06:01"
+   "lastSuccess": "2026-12-30 18:43:20"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 39,
-   "lastSuccess": "2026-12-30 12:06:01"
+   "lastSuccess": "2026-12-30 18:43:20"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-30 12:06:01"
+   "lastSuccess": "2026-12-30 18:43:20"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 65,
-   "lastSuccess": "2026-12-30 12:06:01"
+   "lastSuccess": "2026-12-30 18:43:20"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 15,
-   "lastSuccess": "2026-12-30 12:06:01"
+   "lastSuccess": "2026-12-30 18:43:20"
   }
  },
  "items": [
@@ -1999,9 +1999,9 @@
    "address": "1160 Hunter Ave, 43201",
    "lat": 39.985640363957,
    "lon": -83.009523623896,
-   "price": "$46.00 resident, $55.20 non-resident",
+   "price": "$46.00 resident, $56.60 non-resident",
    "status": "open",
-   "openings": 3,
+   "openings": 1,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -2099,7 +2099,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 20,
+   "openings": 18,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -3421,38 +3421,6 @@
    "firstSeen": "2026-12-09 00:53:09"
   },
   {
-   "id": "rec-10507",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "Saturday 10:10a Swimming Lessons School Age Level 1 (6-12yr)",
-   "category": "Swim",
-   "ages": "Age at least 6 yrs but less than 13 yrs",
-   "ageMin": 72,
-   "ageMax": 156,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "10:10",
-   "endTime": "10:40",
-   "firstDate": "2027-01-09",
-   "lastDate": "2027-02-27",
-   "sessions": 8,
-   "location": "Columbus Aquatics Center",
-   "address": "1160 Hunter Ave, 43201",
-   "lat": 39.985640363957,
-   "lon": -83.009523623896,
-   "price": "$53.00 resident, $63.60 non-resident",
-   "status": "open",
-   "openings": 1,
-   "opensAt": "2026-12-29 12:30:00",
-   "closesAt": "2027-01-17 00:00:00",
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/10507?onlineSiteId=0&from_original_cui=true",
-   "miles": 3.2,
-   "neighborhood": "Short North & Campus",
-   "firstSeen": "2026-12-23 14:05:19"
-  },
-  {
    "id": "rec-10517",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -3603,7 +3571,7 @@
    "lon": -83.009523623896,
    "price": "$53.00 resident, $63.60 non-resident",
    "status": "open",
-   "openings": 3,
+   "openings": 4,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -3768,38 +3736,6 @@
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
    "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/10497?onlineSiteId=0&from_original_cui=true",
-   "miles": 3.2,
-   "neighborhood": "Short North & Campus",
-   "firstSeen": "2026-12-23 14:05:19"
-  },
-  {
-   "id": "rec-10499",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "Saturdays 9:00am Swimming Lessons PreK Level 3 (3-5yrs)",
-   "category": "Swim",
-   "ages": "Age at least 3 yrs but less than 6 yrs",
-   "ageMin": 36,
-   "ageMax": 72,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "09:00",
-   "endTime": "09:30",
-   "firstDate": "2027-01-09",
-   "lastDate": "2027-02-27",
-   "sessions": 8,
-   "location": "Columbus Aquatics Center",
-   "address": "1160 Hunter Ave, 43201",
-   "lat": 39.985640363957,
-   "lon": -83.009523623896,
-   "price": "$53.00 resident, $63.60 non-resident",
-   "status": "open",
-   "openings": 1,
-   "opensAt": "2026-12-29 12:30:00",
-   "closesAt": "2027-01-17 00:00:00",
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/10499?onlineSiteId=0&from_original_cui=true",
    "miles": 3.2,
    "neighborhood": "Short North & Campus",
    "firstSeen": "2026-12-23 14:05:19"
@@ -5526,6 +5462,40 @@
    "firstSeen": "2026-12-23 14:05:19"
   },
   {
+   "id": "rec-9056",
+   "source": "rec",
+   "provider": "Columbus Rec & Parks",
+   "name": "After School Tutoring",
+   "category": "Other",
+   "ages": "Age at least 6 yrs but less than 12 yrs",
+   "ageMin": 72,
+   "ageMax": 144,
+   "days": [
+    "Tue",
+    "Wed",
+    "Thu"
+   ],
+   "startTime": "15:30",
+   "endTime": "17:00",
+   "firstDate": "2027-01-12",
+   "lastDate": "2027-03-11",
+   "sessions": 27,
+   "location": "Dodge Park",
+   "address": "667 Sullivant Ave, Columbus, OH 43215",
+   "lat": 39.9535146,
+   "lon": -83.0148672,
+   "price": "Free",
+   "status": "upcoming",
+   "openings": 12,
+   "opensAt": "2027-01-05 12:30:00",
+   "closesAt": null,
+   "notes": [],
+   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9056?onlineSiteId=0&from_original_cui=true",
+   "miles": 1.5,
+   "neighborhood": "Franklinton & West Side",
+   "firstSeen": "2026-12-30 18:43:20"
+  },
+  {
    "id": "rec-8446",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -5718,6 +5688,39 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
+   "id": "rec-9058",
+   "source": "rec",
+   "provider": "Columbus Rec & Parks",
+   "name": "Dance Diva's Mini's",
+   "category": "Dance",
+   "ages": "Age at least 6 yrs but less than 8 yrs",
+   "ageMin": 72,
+   "ageMax": 96,
+   "days": [
+    "Tue",
+    "Thu"
+   ],
+   "startTime": "17:30",
+   "endTime": "19:30",
+   "firstDate": "2027-01-12",
+   "lastDate": "2027-03-11",
+   "sessions": 18,
+   "location": "Dodge Park",
+   "address": "667 Sullivant Ave, Columbus, OH 43215",
+   "lat": 39.9535146,
+   "lon": -83.0148672,
+   "price": "Free",
+   "status": "upcoming",
+   "openings": 15,
+   "opensAt": "2027-01-05 12:30:00",
+   "closesAt": null,
+   "notes": [],
+   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9058?onlineSiteId=0&from_original_cui=true",
+   "miles": 1.5,
+   "neighborhood": "Franklinton & West Side",
+   "firstSeen": "2026-12-30 18:43:20"
+  },
+  {
    "id": "rec-8733",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -5750,36 +5753,37 @@
    "firstSeen": "2026-12-01 21:53:41"
   },
   {
-   "id": "rec-10380",
+   "id": "rec-9052",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
-   "name": "Drone Photography",
+   "name": "Get Ready for Kindergarten",
    "category": "Other",
-   "ages": "Age at least 6 yrs but less than 18 yrs",
-   "ageMin": 72,
-   "ageMax": 216,
+   "ages": "Age at least 3 yrs but less than 6 yrs",
+   "ageMin": 36,
+   "ageMax": 72,
    "days": [
-    "Tue"
+    "Tue",
+    "Thu"
    ],
-   "startTime": "13:00",
-   "endTime": "14:00",
+   "startTime": "10:00",
+   "endTime": "11:00",
    "firstDate": "2027-01-12",
-   "lastDate": "2027-03-09",
-   "sessions": 8,
-   "location": "Lazelle Woods Park",
-   "address": "8140 Sancus Blvd., Westerville, OH 43081",
-   "lat": 40.1318,
-   "lon": -82.9879,
-   "price": "$64.00 resident, $77.00 non-resident",
+   "lastDate": "2027-03-11",
+   "sessions": 18,
+   "location": "Dodge Park",
+   "address": "667 Sullivant Ave, Columbus, OH 43215",
+   "lat": 39.9535146,
+   "lon": -83.0148672,
+   "price": "Free",
    "status": "upcoming",
-   "openings": 2,
+   "openings": 8,
    "opensAt": "2027-01-05 12:30:00",
    "closesAt": null,
    "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/10380?onlineSiteId=0&from_original_cui=true",
-   "miles": 13.2,
-   "neighborhood": "Northland & Westerville",
-   "firstSeen": "2026-12-15 07:04:00"
+   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9052?onlineSiteId=0&from_original_cui=true",
+   "miles": 1.5,
+   "neighborhood": "Franklinton & West Side",
+   "firstSeen": "2026-12-30 18:43:20"
   },
   {
    "id": "rec-8669",
@@ -6391,6 +6395,39 @@
    "miles": 7.2,
    "neighborhood": "Clintonville",
    "firstSeen": "2026-11-10 18:28:12"
+  },
+  {
+   "id": "rec-9053",
+   "source": "rec",
+   "provider": "Columbus Rec & Parks",
+   "name": "Pre - K Fitness",
+   "category": "Other",
+   "ages": "Age at least 3 yrs but less than 6 yrs",
+   "ageMin": 36,
+   "ageMax": 72,
+   "days": [
+    "Tue",
+    "Thu"
+   ],
+   "startTime": "11:00",
+   "endTime": "11:30",
+   "firstDate": "2027-01-12",
+   "lastDate": "2027-03-11",
+   "sessions": 18,
+   "location": "Dodge Park",
+   "address": "667 Sullivant Ave, Columbus, OH 43215",
+   "lat": 39.9535146,
+   "lon": -83.0148672,
+   "price": "Free",
+   "status": "upcoming",
+   "openings": 10,
+   "opensAt": "2027-01-05 12:30:00",
+   "closesAt": null,
+   "notes": [],
+   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9053?onlineSiteId=0&from_original_cui=true",
+   "miles": 1.5,
+   "neighborhood": "Franklinton & West Side",
+   "firstSeen": "2026-12-30 18:43:20"
   },
   {
    "id": "rec-8109",
@@ -9502,6 +9539,38 @@
    "firstSeen": "2026-12-05 02:57:57"
   },
   {
+   "id": "rec-9068",
+   "source": "rec",
+   "provider": "Columbus Rec & Parks",
+   "name": "Pre-K Arts & Crafts",
+   "category": "Arts",
+   "ages": "Age at least 3 yrs but less than 6 yrs",
+   "ageMin": 36,
+   "ageMax": 72,
+   "days": [
+    "Thu"
+   ],
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "firstDate": "2027-01-14",
+   "lastDate": "2027-03-11",
+   "sessions": 9,
+   "location": "Dodge Park",
+   "address": "667 Sullivant Ave, Columbus, OH 43215",
+   "lat": 39.9535146,
+   "lon": -83.0148672,
+   "price": "Free",
+   "status": "upcoming",
+   "openings": 8,
+   "opensAt": "2027-01-05 12:30:00",
+   "closesAt": null,
+   "notes": [],
+   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9068?onlineSiteId=0&from_original_cui=true",
+   "miles": 1.5,
+   "neighborhood": "Franklinton & West Side",
+   "firstSeen": "2026-12-30 18:43:20"
+  },
+  {
    "id": "rec-9189",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -10526,6 +10595,36 @@
    "firstSeen": "2026-10-30 23:09:05"
   },
   {
+   "id": "rec-9078",
+   "source": "rec",
+   "provider": "Columbus Rec & Parks",
+   "name": "Little Chef's",
+   "category": "Other",
+   "ages": "Age at least 3 yrs but less than 6 yrs",
+   "ageMin": 36,
+   "ageMax": 72,
+   "days": [],
+   "startTime": "",
+   "endTime": "",
+   "firstDate": "2027-01-15",
+   "lastDate": "2027-03-12",
+   "sessions": null,
+   "location": "Dodge Park",
+   "address": "667 Sullivant Ave, Columbus, OH 43215",
+   "lat": 39.9535146,
+   "lon": -83.0148672,
+   "price": "Free",
+   "status": "upcoming",
+   "openings": 5,
+   "opensAt": "2027-01-05 12:30:00",
+   "closesAt": null,
+   "notes": [],
+   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9078?onlineSiteId=0&from_original_cui=true",
+   "miles": 1.5,
+   "neighborhood": "Franklinton & West Side",
+   "firstSeen": "2026-12-30 18:43:20"
+  },
+  {
    "id": "rec-9042",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -11165,6 +11264,38 @@
    "miles": 7.2,
    "neighborhood": "Clintonville",
    "firstSeen": "2026-12-01 00:52:01"
+  },
+  {
+   "id": "rec-9084",
+   "source": "rec",
+   "provider": "Columbus Rec & Parks",
+   "name": "Latch Hook Rug Making",
+   "category": "Other",
+   "ages": "All ages",
+   "ageMin": 0,
+   "ageMax": null,
+   "days": [
+    "Sat"
+   ],
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "firstDate": "2027-01-16",
+   "lastDate": "2027-03-13",
+   "sessions": 9,
+   "location": "Dodge Park",
+   "address": "667 Sullivant Ave, Columbus, OH 43215",
+   "lat": 39.9535146,
+   "lon": -83.0148672,
+   "price": "Free",
+   "status": "upcoming",
+   "openings": 12,
+   "opensAt": "2027-01-05 12:30:00",
+   "closesAt": null,
+   "notes": [],
+   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/9084?onlineSiteId=0&from_original_cui=true",
+   "miles": 1.5,
+   "neighborhood": "Franklinton & West Side",
+   "firstSeen": "2026-12-30 18:43:20"
   },
   {
    "id": "rec-9363",
@@ -13454,7 +13585,7 @@
    "days": [
     "Weekdays"
    ],
-   "startTime": "07:30",
+   "startTime": "08:00",
    "endTime": "17:00",
    "firstDate": "2027-06-07",
    "lastDate": "2027-06-11",
@@ -14326,7 +14457,7 @@
     "Wed",
     "Thu"
    ],
-   "startTime": "07:30",
+   "startTime": "08:00",
    "endTime": "17:00",
    "firstDate": "2027-06-14",
    "lastDate": "2027-06-17",
@@ -15156,7 +15287,7 @@
    "days": [
     "Weekdays"
    ],
-   "startTime": "07:30",
+   "startTime": "08:00",
    "endTime": "17:00",
    "firstDate": "2027-06-21",
    "lastDate": "2027-06-25",
@@ -15960,7 +16091,7 @@
    "days": [
     "Weekdays"
    ],
-   "startTime": "07:30",
+   "startTime": "08:00",
    "endTime": "17:00",
    "firstDate": "2027-06-28",
    "lastDate": "2027-07-02",
@@ -16804,7 +16935,7 @@
     "Thu",
     "Fri"
    ],
-   "startTime": "07:30",
+   "startTime": "08:00",
    "endTime": "17:00",
    "firstDate": "2027-07-06",
    "lastDate": "2027-07-09",
@@ -17600,7 +17731,7 @@
    "days": [
     "Weekdays"
    ],
-   "startTime": "07:30",
+   "startTime": "08:00",
    "endTime": "17:00",
    "firstDate": "2027-07-12",
    "lastDate": "2027-07-16",
@@ -18336,7 +18467,7 @@
    "days": [
     "Weekdays"
    ],
-   "startTime": "07:30",
+   "startTime": "08:00",
    "endTime": "17:00",
    "firstDate": "2027-07-19",
    "lastDate": "2027-07-23",
@@ -19140,7 +19271,7 @@
    "days": [
     "Weekdays"
    ],
-   "startTime": "07:30",
+   "startTime": "08:00",
    "endTime": "17:00",
    "firstDate": "2027-07-26",
    "lastDate": "2027-07-30",
@@ -20010,7 +20141,7 @@
    "days": [
     "Weekdays"
    ],
-   "startTime": "07:30",
+   "startTime": "08:00",
    "endTime": "17:00",
    "firstDate": "2027-08-02",
    "lastDate": "2027-08-06",
@@ -20935,7 +21066,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-30 12:06:01",
+   "changedAt": "2026-12-30 18:43:20",
    "watchOk": true
   },
   {
