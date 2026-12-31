@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-31 01:41:22",
+ "checkedAt": "2026-12-31 12:17:58",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 551,
-   "lastSuccess": "2026-12-31 01:41:22"
+   "lastSuccess": "2026-12-31 12:17:58"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-31 01:41:22"
+   "lastSuccess": "2026-12-31 12:17:58"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 39,
-   "lastSuccess": "2026-12-31 01:41:22"
+   "lastSuccess": "2026-12-31 12:17:58"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-31 01:41:22"
+   "lastSuccess": "2026-12-31 12:17:58"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 66,
-   "lastSuccess": "2026-12-31 01:41:22"
+   "lastSuccess": "2026-12-31 12:17:58"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 15,
-   "lastSuccess": "2026-12-31 01:41:22"
+   "lastSuccess": "2026-12-31 12:17:58"
   }
  },
  "items": [
@@ -2112,7 +2112,7 @@
    "id": "jr-506905-22747401",
    "source": "jackrabbit",
    "provider": "Wendy's Gymnastics",
-   "name": "WINTER BREAK BASH",
+   "name": "WINTER BREAK BASH -Mon 1/4/27",
    "category": "Gymnastics",
    "ages": "5 yrs - 12 yrs",
    "ageMin": 60,
@@ -3037,38 +3037,6 @@
    "firstSeen": "2026-12-23 14:05:19"
   },
   {
-   "id": "rec-10462",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "Thursdays 10:00am Parent-Child Swim Lessons (6mo-3yrs)",
-   "category": "Swim",
-   "ages": "Age at least 6m but less than 3 yrs",
-   "ageMin": 6,
-   "ageMax": 36,
-   "days": [
-    "Thu"
-   ],
-   "startTime": "10:00",
-   "endTime": "10:30",
-   "firstDate": "2027-01-07",
-   "lastDate": "2027-02-25",
-   "sessions": 8,
-   "location": "Columbus Aquatics Center",
-   "address": "1160 Hunter Ave, 43201",
-   "lat": 39.985640363957,
-   "lon": -83.009523623896,
-   "price": "$53.00 resident, $63.60 non-resident",
-   "status": "open",
-   "openings": 1,
-   "opensAt": "2026-12-29 12:30:00",
-   "closesAt": "2027-01-17 00:00:00",
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/10462?onlineSiteId=0&from_original_cui=true",
-   "miles": 3.2,
-   "neighborhood": "Short North & Campus",
-   "firstSeen": "2026-12-23 14:05:19"
-  },
-  {
    "id": "rec-10474",
    "source": "rec",
    "provider": "Columbus Rec & Parks",
@@ -3731,7 +3699,7 @@
    "lon": -83.009523623896,
    "price": "$53.00 resident, $63.60 non-resident",
    "status": "open",
-   "openings": 2,
+   "openings": 1,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -20928,7 +20896,7 @@
    "lon": -82.992757280867,
    "miles": 2,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-31 01:41:22",
+   "changedAt": "2026-12-31 12:17:58",
    "watchOk": true
   },
   {
@@ -21066,7 +21034,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-31 01:41:22",
+   "changedAt": "2026-12-31 12:17:58",
    "watchOk": true
   },
   {
