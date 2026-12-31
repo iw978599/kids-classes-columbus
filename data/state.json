@@ -3526,7 +3526,7 @@
   },
   "rec-10497": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10498": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -4259,6 +4259,10 @@
   "rec-9058": {
    "firstSeen": "2026-12-30 18:43:20",
    "full": false
+  },
+  "jr-506905-22747401": {
+   "firstSeen": "2026-12-31 01:41:22",
+   "full": false
   }
  },
  "watch": {
@@ -4273,8 +4277,8 @@
    "ok": true
   },
   "balletmet": {
-   "hash": "ff71d92e146f1383",
-   "changedAt": "2026-12-27 20:17:04",
+   "hash": "e3b0c44298fc1c14",
+   "changedAt": "2026-12-31 01:41:22",
    "ok": true
   },
   "osu-cms": {
@@ -4309,8 +4313,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "ebb5bc409e920da9",
-   "changedAt": "2026-12-30 18:43:20",
+   "hash": "f933c761b35407da",
+   "changedAt": "2026-12-31 01:41:22",
    "ok": true
   },
   "learn-sing-grow": {
