@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-31 12:17:58",
+ "checkedAt": "2026-12-31 18:41:47",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 551,
-   "lastSuccess": "2026-12-31 12:17:58"
+   "lastSuccess": "2026-12-31 18:41:47"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-31 12:17:58"
+   "lastSuccess": "2026-12-31 18:41:47"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 39,
-   "lastSuccess": "2026-12-31 12:17:58"
+   "lastSuccess": "2026-12-31 18:41:47"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-31 12:17:58"
+   "lastSuccess": "2026-12-31 18:41:47"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 66,
-   "lastSuccess": "2026-12-31 12:17:58"
+   "lastSuccess": "2026-12-31 18:41:47"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 15,
-   "lastSuccess": "2026-12-31 12:17:58"
+   "lastSuccess": "2026-12-31 18:41:47"
   }
  },
  "items": [
@@ -2067,7 +2067,7 @@
    "lon": -83.034094847396,
    "price": "$15.00 tuition",
    "status": "open",
-   "openings": 25,
+   "openings": 23,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -2131,7 +2131,7 @@
    "lon": -83.034094847396,
    "price": "$40.00 tuition",
    "status": "open",
-   "openings": 20,
+   "openings": 18,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -2323,7 +2323,7 @@
    "lon": -83.009523623896,
    "price": "$53.00 resident, $63.60 non-resident",
    "status": "open",
-   "openings": 5,
+   "openings": 4,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -2387,7 +2387,7 @@
    "lon": -83.009523623896,
    "price": "$53.00 resident, $63.60 non-resident",
    "status": "open",
-   "openings": 4,
+   "openings": 3,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -20896,7 +20896,7 @@
    "lon": -82.992757280867,
    "miles": 2,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-31 12:17:58",
+   "changedAt": "2026-12-31 18:41:47",
    "watchOk": true
   },
   {
@@ -21034,7 +21034,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-31 12:17:58",
+   "changedAt": "2026-12-31 18:41:47",
    "watchOk": true
   },
   {
