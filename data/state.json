@@ -4277,13 +4277,13 @@
    "ok": true
   },
   "balletmet": {
-   "hash": "e3b0c44298fc1c14",
-   "changedAt": "2026-12-31 18:41:47",
+   "hash": "ff71d92e146f1383",
+   "changedAt": "2027-01-01 02:08:05",
    "ok": true
   },
   "osu-cms": {
-   "hash": "d15ee36b29ac68f4",
-   "changedAt": "2026-12-18 12:44:39",
+   "hash": "9d1a5325831d9545",
+   "changedAt": "2027-01-01 02:08:05",
    "ok": true
   },
   "soccer-shots": {
@@ -4303,8 +4303,8 @@
    "error": "HTTP 403 for https://ohfranklinctyweb.myvscloud.com/wbwsc/ohfranklinctywt.wsc/search.html?module=AR&type=preschool"
   },
   "fpc": {
-   "hash": "8905c623b3fbb297",
-   "changedAt": "2026-12-30 01:43:40",
+   "hash": "cb2d24a45fb74f25",
+   "changedAt": "2027-01-01 02:08:05",
    "ok": true
   },
   "ua-rec": {
@@ -4313,8 +4313,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "819efb8c1001fb32",
-   "changedAt": "2026-12-31 18:41:47",
+   "hash": "8a660a4e65061c17",
+   "changedAt": "2027-01-01 02:08:05",
    "ok": true
   },
   "learn-sing-grow": {
@@ -4328,8 +4328,8 @@
    "ok": true
   },
   "camp-columbus": {
-   "hash": "ecf5d477bf28dcb0",
-   "changedAt": "2026-12-18 12:44:39",
+   "hash": "dd4cee8a2bcbcbb1",
+   "changedAt": "2027-01-01 02:08:05",
    "ok": true
   },
   "camp-relate-grow": {
@@ -4338,13 +4338,13 @@
    "ok": true
   },
   "camp-audubon": {
-   "hash": "de44a268ffa72096",
-   "changedAt": "2026-12-18 04:47:16",
+   "hash": "0cb6088e233210de",
+   "changedAt": "2027-01-01 02:08:05",
    "ok": true
   },
   "camp-fpc": {
-   "hash": "1f5e9b1f7bed551e",
-   "changedAt": "2026-12-30 01:43:40",
+   "hash": "1722fe6b48c40e7a",
+   "changedAt": "2027-01-01 02:08:05",
    "ok": true
   },
   "camp-cct": {

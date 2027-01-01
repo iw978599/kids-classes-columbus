@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-31 18:41:47",
+ "checkedAt": "2027-01-01 02:08:05",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 551,
-   "lastSuccess": "2026-12-31 18:41:47"
+   "lastSuccess": "2027-01-01 02:08:05"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2026-12-31 18:41:47"
+   "lastSuccess": "2027-01-01 02:08:05"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 39,
-   "lastSuccess": "2026-12-31 18:41:47"
+   "lastSuccess": "2027-01-01 02:08:05"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-31 18:41:47"
+   "lastSuccess": "2027-01-01 02:08:05"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 66,
-   "lastSuccess": "2026-12-31 18:41:47"
+   "lastSuccess": "2027-01-01 02:08:05"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 15,
-   "lastSuccess": "2026-12-31 18:41:47"
+   "lastSuccess": "2027-01-01 02:08:05"
   }
  },
  "items": [
@@ -2131,7 +2131,7 @@
    "lon": -83.034094847396,
    "price": "$40.00 tuition",
    "status": "open",
-   "openings": 18,
+   "openings": 17,
    "opensAt": null,
    "closesAt": null,
    "notes": [],
@@ -2923,7 +2923,7 @@
    "startTime": "10:30",
    "endTime": "11:00",
    "firstDate": "2027-01-07",
-   "lastDate": "2027-01-14",
+   "lastDate": "2027-01-21",
    "sessions": null,
    "location": "Main Library branch",
    "address": "96 S Grant Ave, Columbus, OH 43215",
@@ -2987,7 +2987,7 @@
    "startTime": "18:30",
    "endTime": "19:00",
    "firstDate": "2027-01-07",
-   "lastDate": "2027-01-14",
+   "lastDate": "2027-01-21",
    "sessions": null,
    "location": "Parsons branch",
    "address": "1113 Parsons Ave, Columbus, OH 43206",
@@ -20896,7 +20896,7 @@
    "lon": -82.992757280867,
    "miles": 2,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-31 18:41:47",
+   "changedAt": "2027-01-01 02:08:05",
    "watchOk": true
   },
   {
@@ -20916,7 +20916,7 @@
    "lon": -83.010396128133,
    "miles": 4.3,
    "neighborhood": "Short North & Campus",
-   "changedAt": "2026-12-18 12:44:39",
+   "changedAt": "2027-01-01 02:08:05",
    "watchOk": true
   },
   {
@@ -20994,7 +20994,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-30 01:43:40",
+   "changedAt": "2027-01-01 02:08:05",
    "watchOk": true
   },
   {
@@ -21034,7 +21034,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2026-12-31 18:41:47",
+   "changedAt": "2027-01-01 02:08:05",
    "watchOk": true
   },
   {
@@ -21089,7 +21089,7 @@
    "verified": "2026-10-31",
    "miles": null,
    "neighborhood": "Other locations",
-   "changedAt": "2026-12-18 12:44:39",
+   "changedAt": "2027-01-01 02:08:05",
    "watchOk": true
   },
   {
@@ -21129,7 +21129,7 @@
    "lon": -82.982844283914,
    "miles": 0.6,
    "neighborhood": "German Village & Merion Village",
-   "changedAt": "2026-12-18 04:47:16",
+   "changedAt": "2027-01-01 02:08:05",
    "watchOk": true
   },
   {
@@ -21150,7 +21150,7 @@
    "lon": -82.953519930862,
    "miles": 2.8,
    "neighborhood": "Downtown & Near East",
-   "changedAt": "2026-12-30 01:43:40",
+   "changedAt": "2027-01-01 02:08:05",
    "watchOk": true
   },
   {
