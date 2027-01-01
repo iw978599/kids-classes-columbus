@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-01 02:08:05",
+ "checkedAt": "2027-01-01 12:32:55",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 551,
-   "lastSuccess": "2027-01-01 02:08:05"
+   "lastSuccess": "2027-01-01 12:32:55"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2027-01-01 02:08:05"
+   "lastSuccess": "2027-01-01 12:32:55"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 39,
-   "lastSuccess": "2027-01-01 02:08:05"
+   "lastSuccess": "2027-01-01 12:32:55"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2027-01-01 02:08:05"
+   "lastSuccess": "2027-01-01 12:32:55"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
    "count": 66,
-   "lastSuccess": "2027-01-01 02:08:05"
+   "lastSuccess": "2027-01-01 12:32:55"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 15,
-   "lastSuccess": "2027-01-01 02:08:05"
+   "lastSuccess": "2027-01-01 12:32:55"
   }
  },
  "items": [
@@ -2323,7 +2323,7 @@
    "lon": -83.009523623896,
    "price": "$53.00 resident, $63.60 non-resident",
    "status": "open",
-   "openings": 4,
+   "openings": 3,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -2387,7 +2387,7 @@
    "lon": -83.009523623896,
    "price": "$53.00 resident, $63.60 non-resident",
    "status": "open",
-   "openings": 3,
+   "openings": 2,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -3123,7 +3123,7 @@
    "lon": -83.009523623896,
    "price": "$53.00 resident, $63.60 non-resident",
    "status": "open",
-   "openings": 4,
+   "openings": 3,
    "opensAt": "2026-12-29 12:30:00",
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
@@ -3672,38 +3672,6 @@
    "closesAt": "2027-01-17 00:00:00",
    "notes": [],
    "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/10520?onlineSiteId=0&from_original_cui=true",
-   "miles": 3.2,
-   "neighborhood": "Short North & Campus",
-   "firstSeen": "2026-12-23 14:05:19"
-  },
-  {
-   "id": "rec-10529",
-   "source": "rec",
-   "provider": "Columbus Rec & Parks",
-   "name": "Saturday 9:35a Swimming Lessons School Age Level 3 (6-12yrs)",
-   "category": "Swim",
-   "ages": "Age at least 6 yrs but less than 13 yrs",
-   "ageMin": 72,
-   "ageMax": 156,
-   "days": [
-    "Sat"
-   ],
-   "startTime": "09:35",
-   "endTime": "10:05",
-   "firstDate": "2027-01-09",
-   "lastDate": "2027-02-27",
-   "sessions": 8,
-   "location": "Columbus Aquatics Center",
-   "address": "1160 Hunter Ave, 43201",
-   "lat": 39.985640363957,
-   "lon": -83.009523623896,
-   "price": "$53.00 resident, $63.60 non-resident",
-   "status": "open",
-   "openings": 1,
-   "opensAt": "2026-12-29 12:30:00",
-   "closesAt": "2027-01-17 00:00:00",
-   "notes": [],
-   "url": "https://anc.apm.activecommunities.com/columbusrecparks1/activity/search/detail/10529?onlineSiteId=0&from_original_cui=true",
    "miles": 3.2,
    "neighborhood": "Short North & Campus",
    "firstSeen": "2026-12-23 14:05:19"
@@ -20954,7 +20922,7 @@
    "lon": -83.112805247906,
    "miles": 15.9,
    "neighborhood": "Powell",
-   "changedAt": "2026-12-27 00:56:12",
+   "changedAt": "2027-01-01 12:32:55",
    "watchOk": true
   },
   {
@@ -21034,7 +21002,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2027-01-01 02:08:05",
+   "changedAt": "2027-01-01 12:32:55",
    "watchOk": true
   },
   {
@@ -21070,7 +21038,7 @@
    "verified": "2026-10-31",
    "miles": null,
    "neighborhood": "Upper Arlington",
-   "changedAt": "2026-12-21 16:08:16",
+   "changedAt": "2027-01-01 12:32:55",
    "watchOk": true
   },
   {

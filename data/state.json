@@ -3630,7 +3630,7 @@
   },
   "rec-10529": {
    "firstSeen": "2026-12-23 14:05:19",
-   "full": false
+   "full": true
   },
   "rec-10530": {
    "firstSeen": "2026-12-23 14:05:19",
@@ -4292,8 +4292,8 @@
    "ok": true
   },
   "zoo": {
-   "hash": "ff3198037b394d69",
-   "changedAt": "2026-12-27 00:56:12",
+   "hash": "7ffbc709d242dbaf",
+   "changedAt": "2027-01-01 12:32:55",
    "ok": true
   },
   "metro-parks": {
@@ -4313,8 +4313,8 @@
    "ok": true
   },
   "dublin-dance": {
-   "hash": "8a660a4e65061c17",
-   "changedAt": "2027-01-01 02:08:05",
+   "hash": "ad887148646c9c6f",
+   "changedAt": "2027-01-01 12:32:55",
    "ok": true
   },
   "learn-sing-grow": {
@@ -4323,8 +4323,8 @@
    "ok": true
   },
   "lifetime-ua": {
-   "hash": "947384488bc1b123",
-   "changedAt": "2026-12-21 16:08:16",
+   "hash": "0ade12afd61b464e",
+   "changedAt": "2027-01-01 12:32:55",
    "ok": true
   },
   "camp-columbus": {
