@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-01 18:48:40",
+ "checkedAt": "2027-01-02 01:39:27",
  "baselineAt": "2026-10-30 23:09:05",
  "anchor": "Schiller Park",
  "neighborhoods": [
@@ -24,37 +24,37 @@
    "label": "Columbus Rec & Parks",
    "ok": true,
    "count": 551,
-   "lastSuccess": "2027-01-01 18:48:40"
+   "lastSuccess": "2027-01-02 01:39:27"
   },
   "cct": {
    "label": "Columbus Children's Theatre",
    "ok": true,
    "count": 8,
-   "lastSuccess": "2027-01-01 18:48:40"
+   "lastSuccess": "2027-01-02 01:39:27"
   },
   "bexley": {
    "label": "Bexley Rec",
    "ok": true,
    "count": 39,
-   "lastSuccess": "2027-01-01 18:48:40"
+   "lastSuccess": "2027-01-02 01:39:27"
   },
   "recdesk": {
    "label": "Grandview Heights Rec",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2027-01-01 18:48:40"
+   "lastSuccess": "2027-01-02 01:39:27"
   },
   "jackrabbit": {
    "label": "Wendy's and K Studio",
    "ok": true,
-   "count": 66,
-   "lastSuccess": "2027-01-01 18:48:40"
+   "count": 65,
+   "lastSuccess": "2027-01-02 01:39:27"
   },
   "library": {
    "label": "Columbus Metropolitan Library",
    "ok": true,
    "count": 15,
-   "lastSuccess": "2027-01-01 18:48:40"
+   "lastSuccess": "2027-01-02 01:39:27"
   }
  },
  "items": [
@@ -537,38 +537,6 @@
    "miles": 5.3,
    "neighborhood": "Upper Arlington",
    "firstSeen": "2026-11-10 18:28:12"
-  },
-  {
-   "id": "jr-506905-22179898",
-   "source": "jackrabbit",
-   "provider": "Wendy's Gymnastics",
-   "name": "BEG/INT 6-9 - Wed @ 4:30pm",
-   "category": "Gymnastics",
-   "ages": "6 yrs - 9 yrs",
-   "ageMin": 72,
-   "ageMax": 120,
-   "days": [
-    "Wed"
-   ],
-   "startTime": "16:30",
-   "endTime": "17:25",
-   "firstDate": "2026-08-31",
-   "lastDate": "2027-05-28",
-   "sessions": null,
-   "location": "Wendy's Gymnastics",
-   "address": "2460 Wood Ave, Columbus, OH 43221",
-   "lat": 40.009629846106,
-   "lon": -83.034094847396,
-   "price": "$109.00 tuition",
-   "status": "anytime",
-   "openings": 1,
-   "opensAt": null,
-   "closesAt": null,
-   "notes": [],
-   "url": "https://app.jackrabbitclass.com/reg.asp?id=506905&hc=&initEmpty=&hdrColor=&WL=0&preLoadClassID=22179898&loc=",
-   "miles": 5.3,
-   "neighborhood": "Upper Arlington",
-   "firstSeen": "2026-12-11 18:40:50"
   },
   {
    "id": "jr-506905-22125404",
@@ -21002,7 +20970,7 @@
    "lon": -83.087192475101,
    "miles": 12.6,
    "neighborhood": "Northwest & Dublin",
-   "changedAt": "2027-01-01 12:32:55",
+   "changedAt": "2027-01-02 01:39:27",
    "watchOk": true
   },
   {
